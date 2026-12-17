@@ -1,0 +1,52 @@
+name: Keep Supabase awake
+
+# Pings Life OS and Life HQ once a day so Supabase doesn't hibernate them.
+# Also commits a tiny date file on the 1st of each month, because GitHub
+# switches off scheduled workflows in repos with no activity for 60 days.
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # every day at 03:17 UTC (07:17 Dubai)
+  workflow_dispatch:        # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Life OS
+        run: |
+          curl -fsS --retry 5 --retry-delay 60 --retry-all-errors -X POST \
+            "https://amkcvsmqrqqughzqrkgh.supabase.co/rest/v1/rpc/keepalive" \
+            -H "apikey: sb_publishable_MlGXi3_yfAFhfUWc2idw-g_6dxSGwJw" \
+            -H "Content-Type: application/json" -d '{}'
+          echo " <- Life OS"
+
+      - name: Ping Life HQ
+        run: |
+          curl -fsS --retry 5 --retry-delay 60 --retry-all-errors -X POST \
+            "https://gkpzipgvuuiflmjsozes.supabase.co/rest/v1/rpc/keepalive" \
+            -H "apikey: sb_publishable_KSQR8AHbAyeZRdKe4fOYrw_mF3Y2Qrp" \
+            -H "Content-Type: application/json" -d '{}'
+          echo " <- Life HQ"
+
+  monthly-activity:
+    runs-on: ubuntu-latest
+    needs: ping
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 3 * * *'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record last ping on the 1st of the month (or on a manual run)
+        run: |
+          if [ "$(date -u +%d)" = "01" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            date -u +"%Y-%m-%d %H:%M UTC" > .github/last-keepalive.txt
+            git config user.name "keepalive-bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add .github/last-keepalive.txt
+            git commit -m "Keep-alive: monthly activity" || echo "Nothing to commit"
+            git push
+          else
+            echo "Not the 1st; skipping commit."
+          fi
