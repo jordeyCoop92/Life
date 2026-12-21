@@ -160,8 +160,11 @@ textarea.note-body{min-height:52vh;font-size:17px}
 .hab input{width:19px;height:19px;accent-color:#000;flex:none;margin:0}
 .hab span{min-width:0;overflow-wrap:anywhere}
 .hab small{display:block;font:400 10px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:2px}
-.wk{display:flex;gap:3px;margin-top:6px}
-.wk i{width:12px;height:12px;border:1px solid var(--ink)}
+.wk{display:flex;gap:4px;margin-top:6px}
+.wk>span{display:flex;flex-direction:column;align-items:center;gap:3px}
+.wk b{font:700 9px/1 var(--sans);color:var(--muted)}
+.wk b.td{color:var(--ink)}
+.wk i{width:14px;height:14px;border:1px solid var(--ink)}
 .wk i.on{background:var(--ink)}
 .wk i.na{border-color:#C8C8C8}
 .row.ticked .t{color:var(--muted);text-decoration:line-through}
@@ -910,10 +913,11 @@ function pageHabits() {
   if (!hs.length) h += emptyText('No habits yet. For example: Skincare AM, 10k steps, Read 10 pages.');
   else h += '<ul class="list">' + hs.map(x => {
     let wk = '';
-    for (let k = 6; k >= 0; k--) { const d = addDays(t, -k); wk += '<i class="' + (!habitDue(x, d) ? 'na' : (x.ticks || []).includes(d) ? 'on' : '') + '"></i>'; }
+    const mon = addDays(t, -((dow(t) + 6) % 7));
+    for (let k = 0; k < 7; k++) { const d = addDays(mon, k); wk += '<span><b' + (d === t ? ' class="td"' : '') + '>' + WD1[dow(d)] + '</b><i class="' + (d > t || !habitDue(x, d) ? 'na' : (x.ticks || []).includes(d) ? 'on' : '') + '"></i></span>'; }
     const dueT = habitDue(x, t), on = (x.ticks || []).includes(t);
     const tick = dueT ? '<input type="checkbox" class="htick" data-act="h-tick" data-id="' + esc(x.id) + '" data-d="' + t + '"' + (on ? ' checked' : '') + ' aria-label="Done today: ' + esc(x.title) + '">' : '<span></span>';
-    return '<li class="row habit"><span class="sig" aria-hidden="true">↻</span><button class="rtitle" type="button" data-act="open" data-id="' + esc(x.id) + '"><span class="t">' + esc(x.title) + '</span><span class="preview">' + esc(whereLabel(x).replace(/^Habit · /, '')) + ' · streak ' + streak(x) + ' · best ' + bestStreak(x) + '</span><span class="wk" aria-label="Last 7 days">' + wk + '</span></button>' + tick + '</li>';
+    return '<li class="row habit"><span class="sig" aria-hidden="true">↻</span><button class="rtitle" type="button" data-act="open" data-id="' + esc(x.id) + '"><span class="t">' + esc(x.title) + '</span><span class="preview">' + esc(whereLabel(x).replace(/^Habit · /, '')) + ' · streak ' + streak(x) + ' · best ' + bestStreak(x) + '</span><span class="wk" aria-label="This week, Monday to Sunday">' + wk + '</span></button>' + tick + '</li>';
   }).join('') + '</ul>';
   h += '<button type="button" class="addrow" data-act="h-new">+ New habit</button></div>';
   return h;
