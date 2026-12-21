@@ -130,7 +130,7 @@ button.sig:hover{background:var(--soft)}
 .where{font:400 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:10px 0 0}
 .field{display:flex;flex-direction:column;gap:6px;margin-top:16px;min-width:0}
 .field>label,.field>span{font:700 10px/1 var(--sans);text-transform:uppercase;letter-spacing:.3em}
-input[type=text],input[type=email],input[type=password],input[type=date],input[type=time],input[type=search],select,textarea{font:16px/1.35 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--ink);border-radius:0;padding:10px;width:100%;min-width:0;min-height:44px;-webkit-appearance:none;appearance:none}
+input[type=text],input[type=email],input[type=password],input[type=date],input[type=time],input[type=search],input[type=number],select,textarea{font:16px/1.35 var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--ink);border-radius:0;padding:10px;width:100%;min-width:0;min-height:44px;-webkit-appearance:none;appearance:none}
 select{background-image:linear-gradient(45deg,transparent 50%,#000 50%),linear-gradient(135deg,#000 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:30px}
 textarea{min-height:120px;resize:vertical;line-height:1.5}
 .big-input{font:700 22px/1.2 var(--sans)!important;border:0!important;border-bottom:1px solid var(--ink)!important;padding:6px 0!important}
@@ -155,6 +155,44 @@ textarea.note-body{min-height:52vh;font-size:17px}
 #toast{position:fixed;z-index:50;left:50%;transform:translateX(-50%);bottom:calc(88px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:16px;max-width:calc(100% - 32px);padding:10px 12px 10px 14px;background:var(--ink);color:var(--bg);font-size:14px}
 #toast button{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.1em;text-decoration:underline;min-height:30px}
 @media (prefers-reduced-motion: reduce){.sheet{animation:none}}
+.viewsw{margin-top:12px}
+.label button.fold{flex:1;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left;min-height:22px}
+.bigpct{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:24px}
+.bigpct b{font:700 44px/1 var(--sans);letter-spacing:-.03em}
+.bigpct span{font:400 12px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.pbar{height:8px;border:1px solid var(--ink);margin-top:8px}
+.pbar i{display:block;height:100%;background:var(--ink)}
+.why{font-size:15px;line-height:1.45;margin:14px 0 0;max-width:60ch}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0;line-height:1.4}
+.wday{border-bottom:1px solid var(--ink);padding:0 0 4px;min-height:48px}
+.wday-h{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:36px;font:700 12px/1 var(--sans);text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+.wday ul.list .row{border-bottom:0;padding:0}
+.wday .rtitle{padding:4px 0}
+[data-drag],[data-hold]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.drop-on{background:var(--soft);box-shadow:inset 0 0 0 2px var(--ink)}
+.drag-ghost{position:fixed;z-index:60;pointer-events:none;background:var(--bg);border:1px solid var(--ink);padding:8px 10px;font-size:15px;box-shadow:0 6px 18px rgba(0,0,0,.2);max-width:70vw;transform:translate(-50%,-120%)}
+.row.dragsrc{opacity:.35}
+.picks-hint{font-size:12px;color:var(--muted);margin:6px 0 0}
+.hgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+.hab{display:flex;align-items:center;gap:10px;min-height:52px;padding:4px 0;border-bottom:1px solid var(--ink);font-size:15px;line-height:1.25;min-width:0}
+.hab input{width:19px;height:19px;accent-color:#000;flex:none;margin:0}
+.hab span{min-width:0;overflow-wrap:anywhere}
+.hab small{display:block;font:400 10px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:2px}
+.wk{display:flex;gap:4px;margin-top:6px}
+.wk>span{display:flex;flex-direction:column;align-items:center;gap:3px}
+.wk b{font:700 9px/1 var(--sans);color:var(--muted)}
+.wk b.td{color:var(--ink)}
+.wk i{width:14px;height:14px;border:1px solid var(--ink)}
+.wk i.on{background:var(--ink)}
+.wk i.na{border-color:#C8C8C8}
+.row.ticked .t{color:var(--muted);text-decoration:line-through}
+.days{display:flex;gap:4px;flex-wrap:wrap}
+.days .chip-toggle{min-width:38px;padding:0 6px;text-align:center}
+.row .htick{width:19px;height:19px;accent-color:#000;margin:0 6px 0 0}
+.addline{display:flex;gap:8px;margin-top:14px}
+.addline input{flex:1;min-width:0}
+.rpsum{font-size:14px;margin:12px 0 0;padding:10px 12px;border:1px solid var(--ink)}
+.subhead{font:700 10px/1 var(--sans);text-transform:uppercase;letter-spacing:.3em;margin:18px 0 0}
 html,body{margin:0}
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 [hidden]{display:none!important}
@@ -172,6 +210,9 @@ img{max-width:100%}
 <script>
 (() => {
 'use strict';
+const TEST = /\/test\/?(index\.html)?$/.test(location.pathname);
+const T_E = TEST ? 'journal_entries_test' : 'journal_entries';
+const T_C = TEST ? 'journal_collections_test' : 'journal_collections';
 const HOME_TZ = 'Asia/Dubai'; // zone assumed for old events saved without one
 const ZONES = [['Asia/Dubai', 'Dubai'], ['Asia/Bahrain', 'Bahrain'], ['Europe/London', 'London'], ['Europe/Paris', 'Paris / Central Europe'], ['America/New_York', 'New York']];
 function devTZ() { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || HOME_TZ; } catch (e) { return HOME_TZ; } }
@@ -221,7 +262,8 @@ function slugify(name) { return (name.toLowerCase().normalize('NFKD').replace(/[
 const S = {
   entries: new Map(), cols: new Map(), db: null, mode: 'connecting', gotE: false, gotC: false,
   route: {name: 'index'}, shown: null, sheet: null, noteEdit: false, confirm: null,
-  calYM: todayStr().slice(0, 7), calSel: todayStr(), today: todayStr()
+  calYM: todayStr().slice(0, 7), calSel: todayStr(), today: todayStr(), pickQ: '', colFilter: 'all', showArchived: false,
+  fold: (function () { try { return JSON.parse(localStorage.getItem('lhq-fold') || '{}') || {}; } catch (e) { return {}; } })()
 };
 
 /* ---------- data ---------- */
@@ -229,9 +271,30 @@ const all = () => [...S.entries.values()];
 const liveE = () => all().filter(e => !e.deleted);
 const colName = slug => (S.cols.get(slug) || {}).name || slug;
 const sortedCols = () => [...S.cols.values()].sort((a, b) => a.name.localeCompare(b.name));
+const cmeta = c => (c && c.meta) || {};
+const ctype = c => cmeta(c).type || '';
+const activeCols = () => sortedCols().filter(c => !cmeta(c).archived);
+const colsOfType = t => activeCols().filter(c => ctype(c) === t);
+function useCounts() { const m = new Map(); liveE().forEach(e => (e.collections || []).forEach(s => m.set(s, (m.get(s) || 0) + 1))); return m; }
+const inCol = slug => liveE().filter(e => (e.collections || []).includes(slug));
+const oneOffTasks = slug => inCol(slug).filter(e => e.kind === 'task' && !isRep(e) && status(e) !== 'cancelled');
+function pctOf(list) { const total = list.length, done = list.filter(e => status(e) === 'done').length; return {done, total, pct: total ? Math.round(done / total * 100) : 0}; }
+const projectsOf = goal => colsOfType('project').filter(p => cmeta(p).goal === goal);
+const projPct = slug => pctOf(oneOffTasks(slug));
+function goalPct(slug) {
+  const m = new Map(); oneOffTasks(slug).forEach(e => m.set(e.id, e));
+  projectsOf(slug).forEach(p => oneOffTasks(p.slug).forEach(e => m.set(e.id, e)));
+  return pctOf([...m.values()]);
+}
+const monOf = d => addDays(d, -((dow(d) + 6) % 7));
+function isoWeek(d) { const th = addDays(monOf(d), 3), jan4 = th.slice(0, 4) + '-01-04'; return 1 + Math.round(diffDays(monOf(jan4), monOf(d)) / 7); }
+const barHtml = p => '<div class="pbar" aria-hidden="true"><i style="width:' + p + '%"></i></div>';
 const status = e => e.status || 'open';
 
 function whereLabel(e) {
+  if (e.kind === 'list') return 'List';
+  if (e.kind === 'habit') return 'Habit · ' + (repeatLabel(e.repeat && e.repeat !== 'none' ? e : Object.assign({}, e, {repeat: 'daily'}), e.date) || 'Daily');
+  if (isRep(e)) return '↻ ' + repeatLabel(e, e.date);
   if (e.kind === 'event') return e.startDate ? shortDay(e.startDate) : 'Calendar';
   if (e.date) return shortDay(e.date);
   if (e.month) return monthName(e.month);
@@ -239,16 +302,58 @@ function whereLabel(e) {
 }
 
 const evSpan = e => (isDate(e.endDate) && e.endDate > e.startDate) ? diffDays(e.startDate, e.endDate) : 0;
-function startsOn(e, s) {
-  if (s < e.startDate) return false;
-  const rep = e.repeat || 'none';
-  return rep === 'none' ? s === e.startDate
-    : rep === 'daily' ? true
-    : rep === 'weekly' ? diffDays(e.startDate, s) % 7 === 0
-    : rep === 'biweekly' ? diffDays(e.startDate, s) % 14 === 0
-    : rep === 'monthly' ? s.slice(8) === e.startDate.slice(8)
-    : rep === 'yearly' ? s.slice(5) === e.startDate.slice(5) : false;
+/* Repeats: one rule shape for events, to-dos and habits.
+   repeat: none | daily | everyother | days | weekly | biweekly | monthly | yearly | custom
+   repeatDays: [0-6] (Sun=0) for 'days'; repeatEvery + repeatUnit (day|week|month) for 'custom'
+   repeatEnd: never | date | after; repeatUntil (date) or repeatWeeks (number). */
+function repeatUntil(e, anchor) {
+  if (e.repeatEnd === 'date' && isDate(e.repeatUntil)) return e.repeatUntil;
+  if (e.repeatEnd === 'after' && Number(e.repeatWeeks) > 0) return addDays(anchor, 7 * Number(e.repeatWeeks) - 1);
+  return null;
 }
+function ruleHits(e, anchor, s) {
+  if (!isDate(anchor) || s < anchor) return false;
+  const until = repeatUntil(e, anchor);
+  if (until && s > until) return false;
+  const rep = e.repeat || 'none', dd = diffDays(anchor, s);
+  switch (rep) {
+    case 'none': return s === anchor;
+    case 'daily': return true;
+    case 'everyother': return dd % 2 === 0;
+    case 'days': return (e.repeatDays || []).map(Number).includes(dow(s));
+    case 'weekly': return dd % 7 === 0;
+    case 'biweekly': return dd % 14 === 0;
+    case 'monthly': return s.slice(8) === anchor.slice(8);
+    case 'yearly': return s.slice(5) === anchor.slice(5);
+    case 'custom': {
+      const n = Math.max(1, Math.floor(Number(e.repeatEvery) || 1)), u = e.repeatUnit || 'day';
+      if (u === 'week') return dd % (7 * n) === 0;
+      if (u === 'month') {
+        if (s.slice(8) !== anchor.slice(8)) return false;
+        const m = (Number(s.slice(0, 4)) - Number(anchor.slice(0, 4))) * 12 + (Number(s.slice(5, 7)) - Number(anchor.slice(5, 7)));
+        return m % n === 0;
+      }
+      return dd % n === 0;
+    }
+  }
+  return false;
+}
+const DAYNAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+function repeatLabel(e, anchor) {
+  const rep = e.repeat || 'none';
+  if (rep === 'none') return '';
+  let s;
+  if (rep === 'days') {
+    const ds = [1, 2, 3, 4, 5, 6, 0].filter(d => (e.repeatDays || []).map(Number).includes(d));
+    s = ds.length === 7 ? 'Daily' : ds.length ? ds.map(d => DAYNAMES[d]).join(', ') : 'Set days';
+  } else if (rep === 'custom') {
+    const n = Math.max(1, Math.floor(Number(e.repeatEvery) || 1)), u = e.repeatUnit || 'day';
+    s = 'Every ' + (n === 1 ? u : n + ' ' + u + 's');
+  } else s = {daily: 'Daily', everyother: 'Every other day', weekly: 'Weekly', biweekly: 'Every 2 weeks', monthly: 'Monthly', yearly: 'Yearly'}[rep] || '';
+  const until = anchor ? repeatUntil(e, anchor) : null;
+  return s + (until ? ' until ' + shortDay(until) : '');
+}
+function startsOn(e, s) { return ruleHits(e, e.startDate, s); }
 // One occurrence of a timed event (starting on date s in its own zone), shown in the phone's zone.
 function occLocal(e, s) {
   s = s || e.startDate;
@@ -279,7 +384,35 @@ function byTime(a, b) {
   return ta.localeCompare(tb) || (a.title || '').localeCompare(b.title || '');
 }
 const eventsOn = d => liveE().filter(e => occursOn(e, d)).sort(byTime);
-const dayItems = d => liveE().filter(e => e.kind !== 'event' && e.date === d).sort((a, b) => (a.createdAt || '').localeCompare(b.createdAt || ''));
+const isRep = e => e.kind === 'task' && !!e.repeat && e.repeat !== 'none' && isDate(e.date);
+const isLogKind = e => e.kind === 'task' || e.kind === 'note';
+const dayItems = d => liveE().filter(e => isLogKind(e) && !isRep(e) && e.date === d).sort((a, b) => (a.createdAt || '').localeCompare(b.createdAt || ''));
+const repTasksOn = d => liveE().filter(e => isRep(e) && ruleHits(e, e.date, d) && !(e.skipDates || []).includes(d)).sort((a, b) => (a.title || '').localeCompare(b.title || ''));
+const occDone = (e, d) => (e.doneDates || []).includes(d);
+const habits = () => liveE().filter(e => e.kind === 'habit').sort((a, b) => (a.title || '').localeCompare(b.title || ''));
+const lists = () => liveE().filter(e => e.kind === 'list').sort((a, b) => (a.title || '').localeCompare(b.title || ''));
+const habitDue = (h, d) => isDate(h.date) && ruleHits((h.repeat && h.repeat !== 'none') ? h : Object.assign({}, h, {repeat: 'daily'}), h.date, d);
+function streak(h) {
+  const t = todayStr(), ticks = new Set(h.ticks || []);
+  let d = t, n = 0;
+  if (habitDue(h, t) && !ticks.has(t)) d = addDays(t, -1);
+  for (let i = 0; i < 1500 && isDate(h.date) && d >= h.date; i++, d = addDays(d, -1)) {
+    if (!habitDue(h, d)) continue;
+    if (ticks.has(d)) n++; else break;
+  }
+  return n;
+}
+function bestStreak(h) {
+  const t = todayStr(), ticks = new Set(h.ticks || []);
+  let best = 0, run = 0;
+  if (!isDate(h.date)) return 0;
+  for (let d = h.date, i = 0; d <= t && i < 1500; d = addDays(d, 1), i++) {
+    if (!habitDue(h, d)) continue;
+    if (ticks.has(d)) { run++; if (run > best) best = run; } else if (d !== t) run = 0;
+  }
+  return best;
+}
+const listCount = l => { const it = l.items || []; return it.filter(x => x.done).length + ' of ' + it.length + ' ticked'; };
 function ghostsOn(d) {
   const out = [];
   liveE().forEach(e => {
@@ -290,7 +423,7 @@ function ghostsOn(d) {
   return out;
 }
 function eventWhen(e) {
-  const rep = {daily: 'Daily', weekly: 'Weekly', biweekly: 'Every 2 weeks', monthly: 'Monthly', yearly: 'Yearly'}[e.repeat] || '';
+  const rep = repeatLabel(e, e.startDate);
   let s;
   if (e.allDay) s = (e.endDate && e.endDate > e.startDate) ? shortDay(e.startDate) + ' – ' + shortDay(e.endDate) : 'All day';
   else {
@@ -306,7 +439,7 @@ function eventWhen(e) {
 }
 function futureItems() {
   const t = todayStr(), ym = t.slice(0, 7);
-  return liveE().filter(e => e.kind !== 'event' && status(e) !== 'cancelled' && (
+  return liveE().filter(e => isLogKind(e) && !isRep(e) && status(e) !== 'cancelled' && (
     (e.date && e.date > t) || (!e.date && e.month && e.month >= ym) || (!e.date && !e.month)));
 }
 
@@ -328,20 +461,20 @@ function newId() {
 function writeEntry(e) {
   const id = e.id, body = clone(e); delete body.id; body.updatedAt = nowISO();
   S.entries.set(id, Object.assign({}, body, {id})); render();
-  return queue('e:' + id, () => sb.from('journal_entries').upsert({id, doc: body, updated_at: body.updatedAt}).then(check)).catch(failed);
+  return queue('e:' + id, () => sb.from(T_E).upsert({id, doc: body, updated_at: body.updatedAt}).then(check)).catch(failed);
 }
 function purgeEntry(id) {
   S.entries.delete(id); render();
-  return queue('e:' + id, () => sb.from('journal_entries').delete().eq('id', id).then(check)).catch(failed);
+  return queue('e:' + id, () => sb.from(T_E).delete().eq('id', id).then(check)).catch(failed);
 }
 function writeCol(c) {
-  const row = {slug: c.slug, name: c.name, created_at: c.createdAt || nowISO()};
-  S.cols.set(c.slug, {slug: c.slug, name: c.name, createdAt: row.created_at}); render();
-  return queue('c:' + c.slug, () => sb.from('journal_collections').upsert(row).then(check)).catch(failed);
+  const row = {slug: c.slug, name: c.name, created_at: c.createdAt || nowISO(), meta: c.meta || {}};
+  S.cols.set(c.slug, {slug: c.slug, name: c.name, createdAt: row.created_at, meta: row.meta}); render();
+  return queue('c:' + c.slug, () => sb.from(T_C).upsert(row).then(check)).catch(failed);
 }
 function purgeCol(slug) {
   S.cols.delete(slug); render();
-  return queue('c:' + slug, () => sb.from('journal_collections').delete().eq('slug', slug).then(check)).catch(failed);
+  return queue('c:' + slug, () => sb.from(T_C).delete().eq('slug', slug).then(check)).catch(failed);
 }
 async function fetchAll(table, cols) {
   const out = [];
@@ -358,9 +491,9 @@ async function load() {
   loading = (async () => {
     try {
       await Promise.all([...chains.values()]);
-      const [rows, cols] = await Promise.all([fetchAll('journal_entries', 'id,doc'), fetchAll('journal_collections', 'slug,name,created_at')]);
+      const [rows, cols] = await Promise.all([fetchAll(T_E, 'id,doc'), fetchAll(T_C, 'slug,name,created_at,meta')]);
       const m = new Map(); rows.forEach(r => m.set(r.id, Object.assign({}, r.doc, {id: r.id})));
-      const c = new Map(); cols.forEach(r => c.set(r.slug, {slug: r.slug, name: r.name, createdAt: r.created_at}));
+      const c = new Map(); cols.forEach(r => c.set(r.slug, {slug: r.slug, name: r.name, createdAt: r.created_at, meta: r.meta || {}}));
       S.entries = m; S.cols = c; S.mode = 'live';
     } catch (e) { if (S.mode !== 'live') S.mode = 'error'; }
     loading = null;
@@ -412,7 +545,7 @@ function openSheet(inner, label) {
   setTimeout(() => { const f = root.querySelector('[data-autofocus]'); if (f) { try { f.focus(); } catch (e) {} } }, 80);
 }
 function closeSheet() {
-  const root = $('#sheet-root'); root.innerHTML = ''; root.hidden = true; S.sheet = null;
+  const root = $('#sheet-root'); root.innerHTML = ''; root.hidden = true; S.sheet = null; S.pickQ = '';
   document.body.classList.remove('locked');
 }
 function showErr(msg) { const el = $('#s-err'); if (el) { el.textContent = msg; el.hidden = false; } }
@@ -425,24 +558,97 @@ function monthOptions(selected, from) {
   return o;
 }
 function pickerHtml(set) {
-  const cols = sortedCols();
-  return '<div class="picks">' + cols.map(c => '<button type="button" class="chip-toggle" data-act="pick" data-slug="' + esc(c.slug) + '" aria-pressed="' + set.has(c.slug) + '">' + esc(c.name) + '</button>').join('') + '</div>' +
-    '<div class="inline" style="margin-top:8px"><input type="text" id="newcol" placeholder="New collection" maxlength="40" aria-label="New collection name"><button type="button" class="btn ghost small" data-act="newcol">Add</button></div>';
+  return '<div class="inline"><input type="search" id="pick-q" placeholder="Find or add a collection" maxlength="40" autocomplete="off" aria-label="Find or add a collection" value="' + esc(S.pickQ || '') + '"><button type="button" class="btn ghost small" data-act="newcol">Add</button></div>' +
+    '<div id="picks">' + picksHtml(set) + '</div>';
 }
-function refreshPicker() { const el = $('#picker'); if (el && S.sheet) el.innerHTML = pickerHtml(S.sheet.cols); }
+function picksHtml(set) {
+  const q = (S.pickQ || '').trim().toLowerCase(), uc = useCounts();
+  const chosen = sortedCols().filter(c => set.has(c.slug));
+  let rest = activeCols().filter(c => !set.has(c.slug));
+  if (q) rest = rest.filter(c => c.name.toLowerCase().includes(q));
+  else rest = rest.sort((a, b) => (uc.get(b.slug) || 0) - (uc.get(a.slug) || 0)).slice(0, 8);
+  const chip = c => '<button type="button" class="chip-toggle" data-act="pick" data-slug="' + esc(c.slug) + '" aria-pressed="' + set.has(c.slug) + '">' + esc(c.name) + '</button>';
+  const more = activeCols().filter(c => !set.has(c.slug)).length - rest.length;
+  return '<div class="picks" style="margin-top:8px">' + chosen.map(chip).join('') + rest.map(chip).join('') + '</div>' +
+    (q ? (rest.length ? '' : '<p class="picks-hint">No match. Tap Add to make "' + esc(S.pickQ.trim()) + '".</p>') : (more > 0 ? '<p class="picks-hint">Your most used. Type to find the other ' + more + '.</p>' : ''));
+}
+function refreshPicker() { const el = $('#picks'); if (el && S.sheet && S.sheet.cols) el.innerHTML = picksHtml(S.sheet.cols); }
 function addNewCol() {
-  const inp = $('#newcol'); if (!inp) return;
+  const inp = $('#pick-q'); if (!inp) return;
   const name = inp.value.trim().replace(/\s+/g, ' ');
   if (!name) return;
   const existing = sortedCols().find(c => c.name.toLowerCase() === name.toLowerCase());
   let slug;
   if (existing) slug = existing.slug;
   else { slug = slugify(name); if (S.cols.has(slug)) slug += '-' + Date.now().toString(36).slice(-3); writeCol({slug, name, createdAt: nowISO()}); }
-  if (S.sheet && S.sheet.cols) { S.sheet.cols.add(slug); refreshPicker(); }
+  if (S.sheet && S.sheet.cols) { S.sheet.cols.add(slug); inp.value = ''; S.pickQ = ''; refreshPicker(); }
+}
+
+function repeatFields(e, anchorId, isHabit) {
+  const rep = e.repeat && e.repeat !== 'none' ? e.repeat : (isHabit ? 'daily' : 'none');
+  const o = (v, l, cur) => '<option value="' + v + '"' + (v === cur ? ' selected' : '') + '>' + l + '</option>';
+  const days = (e.repeatDays || []).map(Number), end = e.repeatEnd || 'never', unit = e.repeatUnit || 'day';
+  const hideIf = c => c ? ' hidden' : '';
+  return '<div id="rp" data-anchor="' + esc(anchorId) + '">' +
+    '<div class="field"><label for="rp-rep">Repeats</label><select id="rp-rep">' +
+      (isHabit ? '' : o('none', 'Never', rep)) + o('daily', 'Every day', rep) + o('everyother', 'Every other day', rep) + o('days', 'Set days of the week', rep) +
+      o('weekly', 'Every week', rep) + o('biweekly', 'Every 2 weeks', rep) + o('monthly', 'Every month', rep) + o('yearly', 'Every year', rep) + o('custom', 'Custom', rep) + '</select></div>' +
+    '<div class="field" id="rp-days-f"' + hideIf(rep !== 'days') + '><span>On these days</span><div class="days" id="rp-days">' +
+      [1, 2, 3, 4, 5, 6, 0].map(d => '<button type="button" class="chip-toggle" data-act="rp-day" data-d="' + d + '" aria-pressed="' + days.includes(d) + '" aria-label="' + WD[d] + '">' + WD1[d] + '</button>').join('') + '</div></div>' +
+    '<div class="pair" id="rp-custom-f"' + hideIf(rep !== 'custom') + '><div class="field"><label for="rp-every">Every</label><input type="number" id="rp-every" min="1" max="365" inputmode="numeric" value="' + esc(e.repeatEvery || 3) + '"></div>' +
+      '<div class="field"><label for="rp-unit">Unit</label><select id="rp-unit">' + o('day', 'Days', unit) + o('week', 'Weeks', unit) + o('month', 'Months', unit) + '</select></div></div>' +
+    '<div id="rp-end-f"' + hideIf(rep === 'none') + '><div class="pair"><div class="field"><label for="rp-end">Ends</label><select id="rp-end">' + o('never', 'Never', end) + o('date', 'On a date', end) + o('after', 'After a number of weeks', end) + '</select></div>' +
+      '<div class="field" id="rp-until-f"' + hideIf(end !== 'date') + '><label for="rp-until">Last day</label><input type="date" id="rp-until" value="' + esc(e.repeatUntil || '') + '"></div>' +
+      '<div class="field" id="rp-weeks-f"' + hideIf(end !== 'after') + '><label for="rp-weeks">Weeks</label><input type="number" id="rp-weeks" min="1" max="260" inputmode="numeric" value="' + esc(e.repeatWeeks || 6) + '"></div></div>' +
+      '<p class="rpsum" id="rp-sum"' + hideIf(true) + '></p></div>' +
+  '</div>';
+}
+function readRepeat(isHabit) {
+  const el = $('#rp-rep'); if (!el) return {data: {}};
+  let rep = el.value; if (isHabit && rep === 'none') rep = 'daily';
+  const out = {repeat: rep, repeatDays: null, repeatEvery: null, repeatUnit: null, repeatEnd: null, repeatUntil: null, repeatWeeks: null};
+  if (rep === 'none') return {data: out};
+  if (rep === 'days') {
+    out.repeatDays = [...document.querySelectorAll('#rp-days [aria-pressed="true"]')].map(b => Number(b.dataset.d));
+    if (!out.repeatDays.length) return {error: 'Pick at least one day of the week.'};
+  }
+  if (rep === 'custom') {
+    const n = Math.floor(Number($('#rp-every').value));
+    if (!(n >= 1)) return {error: 'Set how often it repeats.'};
+    out.repeatEvery = n; out.repeatUnit = $('#rp-unit').value;
+  }
+  out.repeatEnd = $('#rp-end').value;
+  if (out.repeatEnd === 'date') {
+    out.repeatUntil = $('#rp-until').value;
+    if (!isDate(out.repeatUntil)) return {error: 'Choose the last day it repeats.'};
+    const a = $('#' + $('#rp').dataset.anchor); if (a && isDate(a.value) && out.repeatUntil < a.value) return {error: 'The last day is before the start.'};
+  }
+  if (out.repeatEnd === 'after') {
+    out.repeatWeeks = Math.floor(Number($('#rp-weeks').value));
+    if (!(out.repeatWeeks >= 1)) return {error: 'Set how many weeks it repeats for.'};
+  }
+  return {data: out};
+}
+function repeatSummary() {
+  const box = $('#rp-sum'); if (!box) return;
+  const r = readRepeat(), a = $('#' + $('#rp').dataset.anchor), anchor = a && a.value;
+  if (r.error || !r.data.repeat || r.data.repeat === 'none' || !isDate(anchor) || r.data.repeatEnd === 'never') { box.hidden = true; return; }
+  const until = repeatUntil(r.data, anchor); if (!until) { box.hidden = true; return; }
+  let n = 0, last = null;
+  for (let d = anchor, i = 0; d <= until && i < 2000; d = addDays(d, 1), i++) if (ruleHits(r.data, anchor, d)) { n++; last = d; }
+  box.innerHTML = '<strong>' + esc(repeatLabel(r.data, anchor)) + '.</strong> ' + n + (n === 1 ? ' time' : ' times') + (n ? ', from ' + esc(shortDay(anchor)) + ' to ' + esc(shortDay(last)) + '.' : '.');
+  box.hidden = false;
+}
+function syncRepeat() {
+  const el = $('#rp-rep'); if (!el) return;
+  const rep = el.value;
+  $('#rp-days-f').hidden = rep !== 'days'; $('#rp-custom-f').hidden = rep !== 'custom'; $('#rp-end-f').hidden = rep === 'none';
+  const end = $('#rp-end').value; $('#rp-until-f').hidden = end !== 'date'; $('#rp-weeks-f').hidden = end !== 'after';
+  repeatSummary();
 }
 
 function eventFields(e) {
-  const rep = e.repeat || 'none', tz = e.tz || devTZ(), etz = e.endTz || tz;
+  const tz = e.tz || devTZ(), etz = e.endTz || tz;
   const zoneOpts = cur => { const list = ZONES.slice(); [devTZ(), tz, etz].forEach(z => { if (z && !list.some(x => x[0] === z)) list.push([z, zoneLabel(z)]); }); return list.map(z => opt(z[0], z[1], cur)).join(''); };
   const opt = (v, l, cur) => '<option value="' + v + '"' + (v === cur ? ' selected' : '') + '>' + l + '</option>';
   const timeHidden = e.allDay ? ' hidden' : '';
@@ -451,8 +657,8 @@ function eventFields(e) {
     '<div class="field ev-time"' + timeHidden + '><label for="ev-st">Start time</label><input type="time" id="ev-st" value="' + esc(e.startTime || '') + '"></div></div>' +
     '<div class="pair"><div class="field"><label for="ev-ed">Ends</label><input type="date" id="ev-ed" value="' + esc(e.endDate || e.startDate || todayStr()) + '"></div>' +
     '<div class="field ev-time"' + timeHidden + '><label for="ev-et">End time</label><input type="time" id="ev-et" value="' + esc(e.endTime || '') + '"></div></div>' +
-    '<div class="pair"><div class="field"><label for="ev-rep">Repeats</label><select id="ev-rep">' + opt('none', 'Never', rep) + opt('daily', 'Every day', rep) + opt('weekly', 'Every week', rep) + opt('biweekly', 'Every 2 weeks', rep) + opt('monthly', 'Every month', rep) + opt('yearly', 'Every year', rep) + '</select></div>' +
-    '<div class="field"><label for="ev-tz">Starts in time zone</label><select id="ev-tz">' + zoneOpts(tz) + '</select></div></div>' +
+    repeatFields(e, 'ev-sd') +
+    '<div class="field"><label for="ev-tz">Starts in time zone</label><select id="ev-tz">' + zoneOpts(tz) + '</select></div>' +
     '<div class="pair ev-time"' + timeHidden + '><div class="field"><label for="ev-etz">Ends in time zone</label><select id="ev-etz">' + zoneOpts(etz) + '</select></div><div class="field"><p class="muted" style="margin:1.6em 0 0;font-size:13px">Times are entered in these zones and shown in your phone\'s time.</p></div></div>' +
     '<div class="field"><label for="ev-loc">Location</label><input type="text" id="ev-loc" maxlength="200" value="' + esc(e.location || '') + '"></div>' +
     '<div class="field"><label for="ev-notes">Notes</label><textarea id="ev-notes">' + esc(e.body || '') + '</textarea></div>';
@@ -464,27 +670,30 @@ function readEvent() {
   if (!allDay && !st) return {error: 'Add a start time, or turn on All day.'};
   const tz = $('#ev-tz').value, etz = $('#ev-etz').value;
   if (!allDay && et && zonedToMs(ed, et, etz) <= zonedToMs(sd, st, tz)) return {error: 'The end time is before the start time.'};
-  return {data: {allDay, startDate: sd, endDate: ed, startTime: allDay ? null : st, endTime: allDay ? null : (et || null),
-    repeat: $('#ev-rep').value, tz, endTz: (!allDay && et && etz !== tz) ? etz : null, location: $('#ev-loc').value.trim(), body: $('#ev-notes').value}};
+  const r = readRepeat(); if (r.error) return r;
+  return {data: Object.assign({allDay, startDate: sd, endDate: ed, startTime: allDay ? null : st, endTime: allDay ? null : (et || null),
+    tz, endTz: (!allDay && et && etz !== tz) ? etz : null, location: $('#ev-loc').value.trim(), body: $('#ev-notes').value}, r.data)};
 }
 
 function openCapture(d) {
   d = d || {};
   const t = todayStr();
-  S.sheet = {type: 'capture', kind: d.kind || 'task', when: d.when || 'day', cols: new Set(d.col ? [d.col] : [])};
-  const segK = k => '<button type="button" data-act="k" data-k="' + k + '" aria-pressed="' + (S.sheet.kind === k) + '">' + ({task: '• Task', note: '– Note', event: '○ Event'}[k]) + '</button>';
+  S.sheet = {type: 'capture', kind: d.kind || 'task', when: d.when || 'day', cols: new Set(d.col ? [d.col] : []), phase: d.phase || null};
+  const segK = k => '<button type="button" data-act="k" data-k="' + k + '" aria-pressed="' + (S.sheet.kind === k) + '">' + ({task: '• Task', note: '– Note', event: '○ Event', list: '☐ List'}[k]) + '</button>';
   const segW = (w, l) => '<button type="button" data-act="w" data-w="' + w + '" aria-pressed="' + (S.sheet.when === w) + '">' + l + '</button>';
-  const isEv = S.sheet.kind === 'event';
+  const isEv = S.sheet.kind === 'event', isList = S.sheet.kind === 'list';
   openSheet(
     '<h2>Add to journal</h2>' +
-    '<div class="seg" role="group" aria-label="Type">' + segK('task') + segK('note') + segK('event') + '</div>' +
+    '<div class="seg" role="group" aria-label="Type">' + segK('task') + segK('note') + segK('event') + segK('list') + '</div>' +
     '<div class="field"><label for="c-title">What</label><input id="c-title" class="big-input" type="text" maxlength="240" autocomplete="off" placeholder="Write it down" data-autofocus></div>' +
-    '<div id="c-tn"' + (isEv ? ' hidden' : '') + '>' +
+    '<div id="c-tn"' + (isEv || isList ? ' hidden' : '') + '>' +
       '<div class="field"><span>When</span><div class="seg" role="group" aria-label="When">' + segW('day', 'A day') + segW('month', 'A month') + segW('later', 'No date') + '</div></div>' +
       '<div class="field" id="c-w-day"' + (S.sheet.when === 'day' ? '' : ' hidden') + '><label for="c-date">Day</label><input type="date" id="c-date" value="' + esc(d.date || t) + '"></div>' +
       '<div class="field" id="c-w-month"' + (S.sheet.when === 'month' ? '' : ' hidden') + '><label for="c-month">Month</label><select id="c-month">' + monthOptions(d.month || t.slice(0, 7)) + '</select></div>' +
       '<div class="field" id="c-body-f"' + (S.sheet.kind === 'note' ? '' : ' hidden') + '><label for="c-body">Note</label><textarea id="c-body" placeholder="Optional. Start a line with # for a heading, - for a list, - [ ] for a checkbox."></textarea></div>' +
+      '<div id="c-rep"' + (S.sheet.kind === 'task' && S.sheet.when === 'day' ? '' : ' hidden') + '>' + repeatFields({}, 'c-date') + '</div>' +
     '</div>' +
+    '<div class="field" id="c-items-f"' + (isList ? '' : ' hidden') + '><label for="c-items">Items</label><textarea id="c-items" placeholder="One item per line"></textarea></div>' +
     '<div id="c-ev"' + (isEv ? '' : ' hidden') + '>' + eventFields({startDate: d.startDate || d.date || t}) + '</div>' +
     '<div class="field"><span>Collections</span><div id="picker">' + pickerHtml(S.sheet.cols) + '</div></div>' +
     '<p class="err" id="s-err" hidden></p>' +
@@ -495,6 +704,11 @@ function submitCapture() {
   const s = S.sheet, title = $('#c-title').value.trim();
   if (!title) { showErr('Write something first.'); return; }
   const e = {id: newId(), kind: s.kind, title, collections: [...s.cols], createdAt: nowISO(), history: []};
+  if (s.kind === 'list') {
+    e.items = $('#c-items').value.split('\n').map(x => x.trim()).filter(Boolean).map(t => ({id: newId(), t, done: false}));
+    e.date = null; e.month = null;
+    closeSheet(); commit(null, e, 'List added'); go('l-' + e.id); return;
+  }
   if (s.kind === 'event') {
     const r = readEvent(); if (r.error) { showErr(r.error); return; }
     Object.assign(e, r.data);
@@ -504,7 +718,12 @@ function submitCapture() {
     else { e.date = null; e.month = null; }
     if (s.kind === 'task') e.status = 'open';
     if (s.kind === 'note') e.body = $('#c-body').value;
+    if (s.kind === 'task' && s.when === 'day') {
+      const r = readRepeat(); if (r.error) { showErr(r.error); return; }
+      if (r.data.repeat !== 'none') { Object.assign(e, r.data); e.doneDates = []; e.skipDates = []; }
+    }
   }
+  if (s.phase && e.collections.includes(s.phase.slug)) e.phases = {[s.phase.slug]: s.phase.id};
   closeSheet();
   commit(null, e, 'Added to ' + whereLabel(e));
 }
@@ -522,7 +741,23 @@ function historyLine(e) {
   const lab = v => isDate(v) ? shortDay(v) : isYM(v) ? monthName(v) : 'Future log';
   return '<p class="where">First written ' + esc(lab(h[0].from)) + ' · moved ' + h.length + (h.length === 1 ? ' time' : ' times') + '</p>';
 }
-function openTaskSheet(e) {
+function openRepTaskSheet(e, occ) {
+  S.sheet = {type: 'reptask', id: e.id, occ, cols: new Set(e.collections || [])};
+  const done = occ && occDone(e, occ);
+  openSheet(
+    '<div class="field"><label for="s-title">Repeating to-do</label><input id="s-title" class="big-input" type="text" maxlength="240" value="' + esc(e.title) + '"></div>' +
+    '<p class="where">↻ ' + esc(repeatLabel(e, e.date)) + ' · from ' + esc(shortDay(e.date)) + (occ ? ' · this one: ' + esc(shortDay(occ)) + (done ? ', done' : '') : '') + '</p>' +
+    (occ ? '<div class="actions"><button type="button" class="btn" data-act="r-done">' + (done ? 'Mark not done' : 'Mark done') + '</button><button type="button" class="btn ghost" data-act="r-skip">Skip this one</button></div>' : '') +
+    '<div class="field"><label for="r-start">Starts</label><input type="date" id="r-start" value="' + esc(e.date) + '"></div>' +
+    repeatFields(e, 'r-start') + phaseFields(e) +
+    '<div class="field"><span>Collections</span><div id="picker">' + pickerHtml(S.sheet.cols) + '</div></div>' +
+    '<p class="err" id="s-err" hidden></p>' +
+    '<div class="actions"><button type="button" class="btn primary" data-act="r-save">Save</button><button type="button" class="btn danger" data-act="s-delete">Delete all</button><button type="button" class="btn ghost" data-act="close">Close</button></div>',
+    'Repeating to-do');
+  setTimeout(repeatSummary, 0);
+}
+function openTaskSheet(e, occ) {
+  if (isRep(e)) { openRepTaskSheet(e, occ); return; }
   S.sheet = {type: 'task', id: e.id, cols: new Set(e.collections || [])};
   const st = status(e);
   openSheet(
@@ -534,6 +769,8 @@ function openTaskSheet(e) {
     '</div>' + moveFields(e) +
     '<div class="field"><span>Collections</span><div id="picker">' + pickerHtml(S.sheet.cols) + '</div></div>' +
     '<p class="err" id="s-err" hidden></p>' +
+    phaseFields(e) +
+    '<div class="field"><span>Make it repeat</span><div><button type="button" class="btn ghost small" data-act="s-repeat">Repeat this to-do</button></div></div>' +
     '<div class="actions"><button type="button" class="btn primary" data-act="s-save">Save</button><button type="button" class="btn danger" data-act="s-delete">Delete</button><button type="button" class="btn ghost" data-act="close">Close</button></div>',
     'Task');
 }
@@ -542,7 +779,7 @@ function openEventSheet(e) {
   S.sheet = {type: 'event', id: e.id, cols: new Set(e.collections || [])};
   openSheet(
     '<div class="field"><label for="s-title">Event</label><input id="s-title" class="big-input" type="text" maxlength="240" value="' + esc(e.title) + '"></div>' +
-    eventFields(e) +
+    eventFields(e) + phaseFields(e) +
     '<div class="field"><span>Collections</span><div id="picker">' + pickerHtml(S.sheet.cols) + '</div></div>' +
     '<p class="err" id="s-err" hidden></p>' +
     '<div class="actions"><button type="button" class="btn primary" data-act="ev-save">Save</button><a class="btn ghost" href="#day-' + esc(evDay(e)) + '" data-go="day-' + esc(evDay(e)) + '">Open day</a><button type="button" class="btn danger" data-act="s-delete">Delete</button></div>',
@@ -555,13 +792,68 @@ function openNoteMetaSheet(e, what) {
     : '<h2>Move note</h2><p class="where">Now on ' + esc(whereLabel(e)) + '</p>' + moveFields(e);
   openSheet(body, what === 'cols' ? 'Collections' : 'Move note');
 }
-function openNewCollection() {
-  S.sheet = {type: 'newcol', cols: new Set()};
-  openSheet('<h2>New collection</h2><div class="field"><label for="nc-name">Name</label><input type="text" id="nc-name" maxlength="40" placeholder="For example: Photography" data-autofocus></div><p class="err" id="s-err" hidden></p><div class="actions"><button type="button" class="btn primary" data-act="nc-create">Create</button><button type="button" class="btn ghost" data-act="close">Close</button></div>', 'New collection');
+function openHabitSheet(h) {
+  const isNew = !h; h = h || {date: todayStr(), repeat: 'daily', collections: []};
+  S.sheet = {type: 'habit', id: isNew ? null : h.id, cols: new Set(h.collections || [])};
+  openSheet(
+    '<h2>' + (isNew ? 'New habit' : 'Habit') + '</h2>' +
+    '<div class="field"><label for="h-title">Habit</label><input id="h-title" class="big-input" type="text" maxlength="120" placeholder="For example: Skincare AM" value="' + esc(h.title || '') + '"' + (isNew ? ' data-autofocus' : '') + '></div>' +
+    '<div class="field"><label for="h-start">Starts</label><input type="date" id="h-start" value="' + esc(h.date || todayStr()) + '"></div>' +
+    repeatFields(h, 'h-start', true) +
+    (isNew ? '' : '<p class="where">Streak ' + streak(h) + ' · best ' + bestStreak(h) + '</p>') +
+    '<div class="field"><span>Collections</span><div id="picker">' + pickerHtml(S.sheet.cols) + '</div></div>' +
+    '<p class="err" id="s-err" hidden></p>' +
+    '<div class="actions"><button type="button" class="btn primary" data-act="h-save">' + (isNew ? 'Add habit' : 'Save') + '</button>' + (isNew ? '' : '<button type="button" class="btn danger" data-act="s-delete">Delete</button>') + '<button type="button" class="btn ghost" data-act="close">Close</button></div>',
+    'Habit');
+  setTimeout(repeatSummary, 0);
+}
+function openListSheet(l) {
+  S.sheet = {type: 'list', id: l.id, cols: new Set(l.collections || [])};
+  openSheet(
+    '<h2>List</h2>' +
+    '<div class="field"><label for="l-title">Name</label><input id="l-title" class="big-input" type="text" maxlength="120" value="' + esc(l.title || '') + '"></div>' +
+    '<div class="field"><span>Collections</span><div id="picker">' + pickerHtml(S.sheet.cols) + '</div></div>' +
+    '<p class="err" id="s-err" hidden></p>' +
+    '<div class="actions"><button type="button" class="btn primary" data-act="l-save">Save</button><button type="button" class="btn danger" data-act="l-delete">Delete list</button><button type="button" class="btn ghost" data-act="close">Close</button></div>',
+    'List');
+}
+function openNewCollection(preset) { openColSheet(null, preset || {}); }
+function openColSheet(slug, preset) {
+  const c = slug ? S.cols.get(slug) : null, m = Object.assign({}, cmeta(c), preset || {});
+  S.sheet = {type: 'colmeta', slug, ctype: m.type || ''};
+  const o = (v, l, cur) => '<option value="' + esc(v) + '"' + (v === cur ? ' selected' : '') + '>' + esc(l) + '</option>';
+  const segT = (t, l) => '<button type="button" data-act="ct" data-t="' + t + '" aria-pressed="' + ((m.type || '') === t) + '">' + l + '</button>';
+  const areas = colsOfType('area'), goals = colsOfType('goal');
+  const empty = c && !inCol(c.slug).length;
+  openSheet(
+    '<h2>' + (c ? 'Collection' : 'New collection') + '</h2>' +
+    '<div class="field"><label for="cs-name">Name</label><input type="text" id="cs-name" class="big-input" maxlength="40" value="' + esc(c ? c.name : '') + '"' + (c ? '' : ' data-autofocus') + ' placeholder="For example: Brand identity"></div>' +
+    '<div class="field"><span>Type</span><div class="seg" role="group" aria-label="Type">' + segT('', 'Plain') + segT('area', 'Area') + segT('goal', 'Goal') + segT('project', 'Project') + '</div>' +
+      '<p class="hint" id="cs-help"></p></div>' +
+    '<div id="cs-goal"' + (m.type === 'goal' ? '' : ' hidden') + '>' +
+      '<div class="pair"><div class="field"><label for="cs-area">Area</label><select id="cs-area">' + o('', 'None', m.area || '') + areas.map(a => o(a.slug, a.name, m.area || '')).join('') + '</select></div>' +
+      '<div class="field"><label for="cs-by">By</label><input type="date" id="cs-by" value="' + esc(m.by || '') + '"></div></div>' +
+      '<div class="field"><label for="cs-why">Why</label><textarea id="cs-why" style="min-height:80px" placeholder="Your reason, in your words">' + esc(m.why || '') + '</textarea></div></div>' +
+    '<div id="cs-proj"' + (m.type === 'project' ? '' : ' hidden') + '>' +
+      '<div class="pair"><div class="field"><label for="cs-goalof">Part of goal</label><select id="cs-goalof">' + o('', 'None', m.goal || '') + goals.map(g => o(g.slug, g.name, m.goal || '')).join('') + '</select></div>' +
+      '<div class="field"><label for="cs-due">Due</label><input type="date" id="cs-due" value="' + esc(m.due || '') + '"></div></div></div>' +
+    '<p class="err" id="s-err" hidden></p>' +
+    '<div class="actions"><button type="button" class="btn primary" data-act="cs-save">' + (c ? 'Save' : 'Create') + '</button>' +
+      (c ? '<button type="button" class="btn" data-act="cs-archive">' + (cmeta(c).archived ? 'Bring back' : 'Archive') + '</button>' : '') +
+      (empty ? '<button type="button" class="btn danger" data-act="cs-remove">Remove</button>' : '') +
+      '<button type="button" class="btn ghost" data-act="close">Close</button></div>' +
+    (c ? '<p class="hint">Archive hides it from Collections and the pickers. Its entries keep it, and you can bring it back.</p>' : ''),
+    'Collection');
+  colTypeHelp();
+}
+function colTypeHelp() {
+  const t = S.sheet && S.sheet.ctype, el = $('#cs-help'); if (!el) return;
+  el.textContent = {'': 'A plain group of entries, like a tag.', area: 'A part of life, like Work or Body. No progress bar.', goal: 'What you want. Its projects and to-dos make up its %.', project: 'Has an end. Done when its to-dos are done.'}[t || ''];
+  $('#cs-goal').hidden = t !== 'goal'; $('#cs-proj').hidden = t !== 'project';
 }
 
 /* ---------- rows ---------- */
-function sigOf(e) { return e.kind === 'note' ? '–' : e.kind === 'event' ? '○' : status(e) === 'done' ? '×' : '•'; }
+function sigOf(e, occ) { return e.kind === 'note' ? '–' : e.kind === 'event' ? '○' : e.kind === 'list' ? '☐' : e.kind === 'habit' ? '↻' : (occ ? occDone(e, occ) : status(e) === 'done') ? '×' : '•'; }
 function chipsHtml(list) {
   if (!list || !list.length) return '';
   return '<span class="chips">' + list.map(s => '<span class="chip">' + esc(colName(s)) + '</span>').join('') + '</span>';
@@ -569,18 +861,26 @@ function chipsHtml(list) {
 function firstLine(body) {
   return ((body || '').split('\n').map(l => l.replace(/^\s*#+\s*/, '').replace(/^\s*[-*]\s*(\[[ xX]\]\s*)?/, '').trim()).filter(Boolean)[0]) || '';
 }
-function openAttrs(e) { return e.kind === 'note' ? 'data-go="n-' + esc(e.id) + '"' : 'data-act="open" data-id="' + esc(e.id) + '"'; }
+function openAttrs(e, occ) {
+  if (e.kind === 'note') return 'data-go="n-' + esc(e.id) + '"';
+  if (e.kind === 'list') return 'data-go="l-' + esc(e.id) + '"';
+  return 'data-act="open" data-id="' + esc(e.id) + '"' + (occ ? ' data-occ="' + esc(occ) + '"' : '');
+}
 function rowEntry(e, o) {
   o = o || {};
-  const cls = 'row ' + e.kind + (e.kind === 'task' ? ' ' + status(e) : '');
+  const occ = o.occ || null, st = occ ? (occDone(e, occ) ? 'done' : 'open') : status(e);
+  const cls = 'row ' + e.kind + (e.kind === 'task' ? ' ' + st : '');
   const sig = e.kind === 'task'
-    ? '<button class="sig" type="button" data-act="toggle" data-id="' + esc(e.id) + '" aria-label="' + (status(e) === 'open' ? 'Mark done' : 'Reopen') + ': ' + esc(e.title) + '">' + sigOf(e) + '</button>'
+    ? '<button class="sig" type="button" data-act="toggle" data-id="' + esc(e.id) + '"' + (occ ? ' data-occ="' + esc(occ) + '"' : '') + ' aria-label="' + (st === 'open' ? 'Mark done' : 'Reopen') + ': ' + esc(e.title) + '">' + sigOf(e, occ) + '</button>'
     : '<span class="sig" aria-hidden="true">' + sigOf(e) + '</span>';
   let sub = '';
   if (e.kind === 'event') sub = '<span class="preview">' + esc(eventWhen(e)) + (e.location ? ' · ' + esc(e.location) : '') + '</span>';
   else if (e.kind === 'note' && e.body) sub = '<span class="preview">' + esc(firstLine(e.body)) + '</span>';
+  else if (e.kind === 'list') sub = '<span class="preview">' + esc(listCount(e)) + '</span>';
+  else if (e.kind === 'habit') sub = '<span class="preview">Streak ' + streak(e) + '</span>';
+  else if (occ && isRep(e)) sub = '<span class="preview">↻ ' + esc(repeatLabel(e, e.date)) + '</span>';
   const third = o.extra ? o.extra : o.meta ? '<span class="meta">' + esc(o.meta) + '</span>' : '<span></span>';
-  return '<li class="' + cls + '">' + sig + '<button class="rtitle" type="button" ' + openAttrs(e) + '><span class="t">' + esc(e.title || 'Untitled') + '</span>' + sub + chipsHtml(e.collections) + '</button>' + third + '</li>';
+  return '<li class="' + cls + '"' + (o.drag && (e.kind === 'task' || e.kind === 'note') && !isRep(e) ? ' data-drag="' + esc(e.id) + '"' : '') + '>' + sig + '<button class="rtitle" type="button" ' + openAttrs(e, occ) + '><span class="t">' + esc(e.title || 'Untitled') + '</span>' + sub + chipsHtml(e.collections) + '</button>' + third + '</li>';
 }
 function rowGhost(g) {
   const toDay = isDate(g.h.to);
@@ -601,8 +901,9 @@ function pageIndex() {
     [e.date && e.date.slice(0, 7), e.month, e.kind === 'event' && e.startDate && e.startDate.slice(0, 7), e.createdAt && e.createdAt.slice(0, 7)]
       .forEach(m => { if (isYM(m) && m <= ym) months.add(m); });
   });
-  const countIn = m => L.filter(e => (e.date && e.date.startsWith(m)) || (!e.date && e.month === m) || (e.kind === 'event' && e.startDate && e.startDate.startsWith(m))).length;
-  const todayCount = dayItems(t).length + eventsOn(t).length;
+  const countIn = m => L.filter(e => (isLogKind(e) || e.kind === 'event') && ((e.date && e.date.startsWith(m)) || (!e.date && e.month === m) || (e.kind === 'event' && e.startDate && e.startDate.startsWith(m)))).length;
+  const todayCount = dayItems(t).length + repTasksOn(t).length + eventsOn(t).length;
+  const hs = habits(), hDue = hs.filter(x => habitDue(x, t)), hDone = hDue.filter(x => (x.ticks || []).includes(t)).length;
   const deleted = all().filter(e => e.deleted).length;
   const item = (tok, name, sub, n) => '<li><a href="#' + tok + '" data-go="' + tok + '"><span class="name">' + name + (sub ? '<small>' + sub + '</small>' : '') + '</span><span class="lead"></span><span class="n">' + n + '</span></a></li>';
   const statusLine = S.mode === 'live' ? 'Saved automatically' : S.mode === 'connecting' ? 'Opening your journal…' : '';
@@ -613,7 +914,10 @@ function pageIndex() {
       item('day-' + t, 'Today', esc(shortDay(t)), todayCount) +
       item('calendar', 'Calendar', 'Events and appointments', eventsUpcoming(30).length) +
       item('future', 'Future log', 'Later, by month', futureItems().filter(e => status(e) === 'open' || e.kind === 'note').length) +
-      item('collections', 'Collections', S.cols.size ? sortedCols().slice(0, 3).map(c => esc(c.name)).join(', ') + (S.cols.size > 3 ? '…' : '') : 'Group entries by subject', S.cols.size) +
+      item('collections', 'Collections', activeCols().length ? 'Goals, projects, areas and more' : 'Group entries by subject', activeCols().length) +
+      item('week-' + monOf(t), 'This week', 'Week ' + isoWeek(t) + ', drag to move', '›') +
+      item('habits', 'Habits', hs.length ? hDone + ' of ' + hDue.length + ' done today' : 'Things you do regularly, with streaks', hs.length) +
+      item('lists', 'Lists', 'Shopping and other tick-off lists', lists().length) +
     '</ul></div>' +
     '<div class="section"><p class="label">Months</p><ul class="toc months">' +
       [...months].sort().reverse().map(m => item('month-' + m, esc(monthName(m)), m === ym ? 'This month' : '', countIn(m))).join('') +
@@ -626,22 +930,71 @@ function pageIndex() {
     (statusLine ? '<p class="status">' + statusLine + '</p>' : '');
 }
 
+function viewSwitch(cur, d) {
+  const b = (k, tok, l) => '<button type="button" data-go="' + tok + '" aria-pressed="' + (cur === k) + '">' + l + '</button>';
+  return '<div class="seg viewsw" role="group" aria-label="View">' + b('day', 'day-' + d, 'Day') + b('week', 'week-' + monOf(d), 'Week') + b('month', 'month-' + d.slice(0, 7), 'Month') + '</div>';
+}
+function foldLabel(k, text, right, defOpen) {
+  const open = S.fold[k] == null ? defOpen !== false : S.fold[k];
+  return {open, html: '<p class="label"><button type="button" class="fold" data-act="fold" data-k="' + k + '" aria-expanded="' + open + '">' + (open ? '▾ ' : '▸ ') + text + '</button>' + (right || '') + '</p>'};
+}
+function pageWeek(mon) {
+  const t = todayStr(), sun = addDays(mon, 6);
+  const prev = addDays(mon, -7), next = addDays(mon, 7), inWeek = t >= mon && t <= sun;
+  let h = topbar(backIndex + ' <span aria-hidden="true">·</span> <a href="#month-' + mon.slice(0, 7) + '" data-go="month-' + mon.slice(0, 7) + '">' + esc(monthName(mon.slice(0, 7))) + '</a>',
+    '<a href="#week-' + prev + '" data-go="week-' + prev + '" aria-label="Previous week">‹</a>' + (!inWeek ? '<a href="#week-' + monOf(t) + '" data-go="week-' + monOf(t) + '" style="width:auto;padding:0 8px;font-size:13px">Today</a>' : '') + '<a href="#week-' + next + '" data-go="week-' + next + '" aria-label="Next week">›</a>');
+  h += viewSwitch('week', inWeek ? t : mon);
+  const range = parseD(mon).getUTCDate() + (mon.slice(5, 7) !== sun.slice(5, 7) ? ' ' + MONTHS[Number(mon.slice(5, 7)) - 1] : '') + ' to ' + parseD(sun).getUTCDate() + ' ' + MONTHS[Number(sun.slice(5, 7)) - 1] + ' ' + sun.slice(0, 4);
+  h += '<h1 class="title-xl">Week ' + isoWeek(mon) + '</h1><p class="kicker">' + esc(range) + '</p><div class="section">';
+  for (let i = 0; i < 7; i++) {
+    const d = addDays(mon, i), dt = parseD(d);
+    const rows = eventsOn(d).map(e => rowEntry(e, {meta: e.allDay ? '' : occLocal(e, (function () { for (let k = -1; k <= evSpan(e) + 1; k++) { const s = addDays(d, -k); if (startsOn(e, s)) return s; } return e.startDate; })()).st}))
+      .concat(dayItems(d).map(e => rowEntry(e, {drag: true})))
+      .concat(repTasksOn(d).map(e => rowEntry(e, {occ: d})));
+    h += '<div class="wday" data-drop="' + d + '"><a class="wday-h" href="#day-' + d + '" data-go="day-' + d + '"><span>' + WD[dt.getUTCDay()].slice(0, 3) + ' ' + dt.getUTCDate() + (d === t ? ' <span class="pill">Today</span>' : '') + '</span><span aria-hidden="true">›</span></a>' +
+      (rows.length ? '<ul class="list">' + rows.join('') + '</ul>' : '') + '</div>';
+  }
+  h += '</div><p class="hint">Hold a to-do and drag it to another day to move it. Tap a day to open it.</p>';
+  return h;
+}
+function todayExtras() {
+  let h = '';
+  const ps = colsOfType('project');
+  if (ps.length) {
+    const f = foldLabel('projects', 'Projects · ' + ps.length, '<a href="#collections" data-go="collections">All ›</a>');
+    h += '<div class="section">' + f.html + (f.open ? '<ul class="toc">' + ps.map(p => { const r = projPct(p.slug); return '<li><a href="#c-' + esc(p.slug) + '" data-go="c-' + esc(p.slug) + '"><span class="name" style="font-size:16px">' + esc(p.name) + '</span><span class="lead"></span><span class="n">' + r.pct + '%</span></a></li>'; }).join('') + '</ul>' : '') + '</div>';
+  }
+  const gs = colsOfType('goal');
+  if (gs.length) {
+    const f = foldLabel('goals', 'Goals · ' + gs.length, '<a href="#collections" data-go="collections">All ›</a>', false);
+    h += '<div class="section">' + f.html + (f.open ? '<ul class="toc">' + gs.map(g => '<li><a href="#c-' + esc(g.slug) + '" data-go="c-' + esc(g.slug) + '"><span class="name" style="font-size:16px">' + esc(g.name) + '</span><span class="lead"></span><span class="n">' + goalPct(g.slug).pct + '%</span></a></li>').join('') + '</ul>' : '') + '</div>';
+  }
+  return h;
+}
+
 function pageDay(d) {
   const t = todayStr(), dt = parseD(d), ym = d.slice(0, 7);
-  const evs = eventsOn(d), items = dayItems(d), ghosts = ghostsOn(d);
-  const earlier = d === t ? liveE().filter(e => e.kind === 'task' && status(e) === 'open' && e.date && e.date < t).sort((a, b) => a.date.localeCompare(b.date)) : [];
+  const evs = eventsOn(d), items = dayItems(d), reps = repTasksOn(d), ghosts = ghostsOn(d);
+  const earlier = d === t ? liveE().filter(e => e.kind === 'task' && !isRep(e) && status(e) === 'open' && e.date && e.date < t).sort((a, b) => a.date.localeCompare(b.date)) : [];
   const prev = addDays(d, -1), next = addDays(d, 1);
   let h = topbar(backIndex + ' <span aria-hidden="true">·</span> <a href="#month-' + ym + '" data-go="month-' + ym + '">' + esc(monthName(ym)) + '</a>',
     '<a href="#day-' + prev + '" data-go="day-' + prev + '" aria-label="Previous day">‹</a>' + (d !== t ? '<a href="#day-' + t + '" data-go="day-' + t + '" aria-label="Today" style="width:auto;padding:0 8px;font-size:13px">Today</a>' : '') + '<a href="#day-' + next + '" data-go="day-' + next + '" aria-label="Next day">›</a>');
+  h += viewSwitch('day', d);
   h += '<div class="head"><div class="bignum">' + dt.getUTCDate() + '</div><div class="headtext"><div class="wd">' + WD[dt.getUTCDay()] + (d === t ? ' <span class="pill">Today</span>' : '') + '</div><div class="sub">' + esc(monthName(ym)) + '</div></div></div>';
-  if (evs.length) h += '<div class="section"><p class="label">Events</p><ul class="list">' + evs.map(e => rowEntry(e)).join('') + '</ul></div>';
-  h += '<div class="section"><p class="label">Log</p>';
-  if (items.length || ghosts.length) h += '<ul class="list">' + items.map(e => rowEntry(e)).join('') + ghosts.map(rowGhost).join('') + '</ul>';
+  if (evs.length) { const f = foldLabel('events', 'Events · ' + evs.length); h += '<div class="section">' + f.html + (f.open ? '<ul class="list">' + evs.map(e => rowEntry(e)).join('') + '</ul>' : '') + '</div>'; }
+  const fl = foldLabel('log', 'Log');
+  h += '<div class="section">' + fl.html;
+  if (!fl.open) h += '';
+  else if (items.length || reps.length || ghosts.length) h += '<ul class="list">' + items.map(e => rowEntry(e)).join('') + reps.map(e => rowEntry(e, {occ: d})).join('') + ghosts.map(rowGhost).join('') + '</ul>';
   else h += emptyText('Nothing on this page yet.');
-  h += '<button type="button" class="addrow" data-act="add-here">+ Add to ' + (d === t ? 'today' : esc(shortDay(d))) + '</button></div>';
+  if (fl.open) h += '<button type="button" class="addrow" data-act="add-here">+ Add to ' + (d === t ? 'today' : esc(shortDay(d))) + '</button>';
+  h += '</div>';
+  h += habitsSection(d);
+  if (d === t) h += todayExtras();
   if (earlier.length) {
-    h += '<div class="section"><p class="label">Still open from earlier days</p><ul class="list">' +
-      earlier.map(e => rowEntry(e, {extra: '<button type="button" class="mini" data-act="move-here" data-id="' + esc(e.id) + '">Move here</button>'})).join('') + '</ul></div>';
+    const f = foldLabel('earlier', 'Still open from earlier · ' + earlier.length);
+    h += '<div class="section">' + f.html + (f.open ? '<ul class="list">' +
+      earlier.map(e => rowEntry(e, {extra: '<button type="button" class="mini" data-act="move-here" data-id="' + esc(e.id) + '">Move here</button>'})).join('') + '</ul>' : '') + '</div>';
   }
   return h;
 }
@@ -650,22 +1003,94 @@ function pageMonth(ym) {
   const t = todayStr(), n = daysInMonth(ym);
   const prev = addMonths(ym, -1), next = addMonths(ym, 1);
   let h = topbar(backIndex, '<a href="#month-' + prev + '" data-go="month-' + prev + '" aria-label="Previous month">‹</a><a href="#month-' + next + '" data-go="month-' + next + '" aria-label="Next month">›</a>');
+  h += viewSwitch('month', ym === t.slice(0, 7) ? t : ym + '-01');
   h += '<h1 class="title-xl">' + MONTHS[Number(ym.slice(5)) - 1] + '</h1><p class="kicker">' + ym.slice(0, 4) + ' · monthly log</p>';
   h += '<div class="section"><p class="label">Calendar</p>';
   for (let i = 1; i <= n; i++) {
     const d = ym + '-' + pad(i), w = dow(d), evs = eventsOn(d);
-    const open = dayItems(d).filter(e => e.kind === 'task' && status(e) === 'open').length;
+    const open = dayItems(d).filter(e => e.kind === 'task' && status(e) === 'open').length + repTasksOn(d).filter(e => !occDone(e, d)).length;
     const bits = evs.map(e => '<span class="ev">' + esc(e.title) + '</span>' + (e.allDay ? '' : ' <small>' + esc(occLocal(e, (function () { for (let k = -1; k <= evSpan(e) + 1; k++) { const s = addDays(d, -k); if (startsOn(e, s)) return s; } return e.startDate; })()).st) + '</small>')).join(' · ');
-    h += '<a class="mrow' + (w === 0 || w === 6 ? ' we' : '') + (d === t ? ' today' : '') + '" href="#day-' + d + '" data-go="day-' + d + '"><span class="mday"><b>' + i + '</b> ' + WD1[w] + '</span><span class="mev">' + bits + (open ? (bits ? ' ' : '') + '<small>' + open + ' task' + (open > 1 ? 's' : '') + '</small>' : '') + '</span></a>';
+    h += '<a class="mrow' + (w === 0 || w === 6 ? ' we' : '') + (d === t ? ' today' : '') + '" href="#day-' + d + '" data-go="day-' + d + '" data-drop="' + d + '"><span class="mday"><b>' + i + '</b> ' + WD1[w] + '</span><span class="mev">' + bits + (open ? (bits ? ' ' : '') + '<small>' + open + ' task' + (open > 1 ? 's' : '') + '</small>' : '') + '</span></a>';
   }
   h += '</div>';
   const monthOnly = liveE().filter(e => e.kind === 'task' && !e.date && e.month === ym).sort((a, b) => (a.createdAt || '').localeCompare(b.createdAt || ''));
-  const dated = liveE().filter(e => e.kind === 'task' && e.date && e.date.startsWith(ym)).sort((a, b) => a.date.localeCompare(b.date));
+  const dated = liveE().filter(e => e.kind === 'task' && !isRep(e) && e.date && e.date.startsWith(ym)).sort((a, b) => a.date.localeCompare(b.date));
+  const repsM = liveE().filter(e => isRep(e) && (function () { for (let i = 1; i <= n; i++) if (ruleHits(e, e.date, ym + '-' + pad(i))) return true; return false; })()).sort((a, b) => (a.title || '').localeCompare(b.title || ''));
   h += '<div class="section"><p class="label">Tasks this month</p>';
-  if (monthOnly.length || dated.length) h += '<ul class="list">' + monthOnly.map(e => rowEntry(e, {meta: 'Any day'})).join('') + dated.map(e => rowEntry(e, {meta: shortDay(e.date)})).join('') + '</ul>';
+  if (monthOnly.length || dated.length) h += '<ul class="list">' + monthOnly.map(e => rowEntry(e, {meta: 'Any day', drag: true})).join('') + dated.map(e => rowEntry(e, {meta: shortDay(e.date), drag: true})).join('') + '</ul><p class="hint">Hold a to-do and drag it onto a day above to move it.</p>';
   else h += emptyText('No tasks for ' + MONTHS[Number(ym.slice(5)) - 1] + ' yet.');
   h += '<button type="button" class="addrow" data-act="add-here">+ Add a task for ' + esc(monthName(ym)) + '</button></div>';
+  if (repsM.length) h += '<div class="section"><p class="label">Repeating</p><ul class="list">' + repsM.map(e => rowEntry(e, {meta: repeatLabel(e, e.date)})).join('') + '</ul></div>';
   return h;
+}
+
+function habitsSection(d) {
+  const hs = habits(); if (!hs.length) return '';
+  const t = todayStr(), due = hs.filter(x => habitDue(x, d)), future = d > t;
+  const f = foldLabel('habits', 'Habits' + (due.length ? ' · ' + due.filter(x => (x.ticks || []).includes(d)).length + ' of ' + due.length : ''), '<a href="#habits" data-go="habits">All ›</a>');
+  let h = '<div class="section">' + f.html;
+  if (!f.open) return h + '</div>';
+  if (!due.length) return h + emptyText('No habits due on this day.') + '</div>';
+  h += '<div class="hgrid">' + due.map(x => {
+    const on = (x.ticks || []).includes(d), s = streak(x);
+    return '<label class="hab"><input type="checkbox" data-act="h-tick" data-id="' + esc(x.id) + '" data-d="' + d + '"' + (on ? ' checked' : '') + (future ? ' disabled' : '') + '><span>' + esc(x.title) + (s ? '<small>' + s + '-day streak</small>' : '') + '</span></label>';
+  }).join('') + '</div></div>';
+  return h;
+}
+function pageHabits() {
+  const hs = habits(), t = todayStr();
+  let h = topbar(backIndex) + '<h1 class="title-xl">Habits</h1><p class="kicker">Tick them on the day page or here. A streak counts the due days in a row.</p>';
+  h += '<div class="section">';
+  if (!hs.length) h += emptyText('No habits yet. For example: Skincare AM, 10k steps, Read 10 pages.');
+  else h += '<ul class="list">' + hs.map(x => {
+    let wk = '';
+    const mon = addDays(t, -((dow(t) + 6) % 7));
+    for (let k = 0; k < 7; k++) { const d = addDays(mon, k); wk += '<span><b' + (d === t ? ' class="td"' : '') + '>' + WD1[dow(d)] + '</b><i class="' + (d > t || !habitDue(x, d) ? 'na' : (x.ticks || []).includes(d) ? 'on' : '') + '"></i></span>'; }
+    const dueT = habitDue(x, t), on = (x.ticks || []).includes(t);
+    const tick = dueT ? '<input type="checkbox" class="htick" data-act="h-tick" data-id="' + esc(x.id) + '" data-d="' + t + '"' + (on ? ' checked' : '') + ' aria-label="Done today: ' + esc(x.title) + '">' : '<span></span>';
+    return '<li class="row habit"><span class="sig" aria-hidden="true">↻</span><button class="rtitle" type="button" data-act="open" data-id="' + esc(x.id) + '"><span class="t">' + esc(x.title) + '</span><span class="preview">' + esc(whereLabel(x).replace(/^Habit · /, '')) + ' · streak ' + streak(x) + ' · best ' + bestStreak(x) + '</span><span class="wk" aria-label="This week, Monday to Sunday">' + wk + '</span></button>' + tick + '</li>';
+  }).join('') + '</ul>';
+  h += '<button type="button" class="addrow" data-act="h-new">+ New habit</button></div>';
+  return h;
+}
+function pageLists() {
+  const ls = lists();
+  let h = topbar(backIndex) + '<h1 class="title-xl">Lists</h1><p class="kicker">Lists you tick off. They are not to-dos.</p>';
+  h += '<div class="section">';
+  if (!ls.length) h += emptyText('No lists yet. For example: Food shopping, Packing.');
+  else h += '<ul class="toc">' + ls.map(l => {
+    const left = (l.items || []).filter(x => !x.done).length;
+    return '<li><a href="#l-' + esc(l.id) + '" data-go="l-' + esc(l.id) + '"><span class="name">' + esc(l.title) + '<small>' + esc(listCount(l)) + '</small></span><span class="lead"></span><span class="n">' + left + '</span></a></li>';
+  }).join('') + '</ul>';
+  h += '<button type="button" class="addrow" data-act="add-here">+ New list</button></div>';
+  return h;
+}
+function pageList(id) {
+  const l = S.entries.get(id), back = '<a href="#lists" data-go="lists">‹ Lists</a>';
+  if (!l || l.deleted || l.kind !== 'list') return topbar(back) + '<div class="section">' + (S.mode === 'connecting' ? emptyText('') : '<p class="empty">This list isn\'t here any more. It may be in <a href="#deleted" data-go="deleted">Recently deleted</a>.</p>') + '</div>';
+  const it = l.items || [];
+  let h = topbar(back) + '<h1 class="title-xl">' + esc(l.title || 'List') + '</h1><p class="kicker">☐ List · ' + esc(listCount(l)) + '</p>';
+  h += '<div class="section">';
+  h += it.length ? '<ul class="list">' + it.map((x, i) =>
+    '<li class="row task' + (x.done ? ' done ticked' : ' open') + '"><button class="sig" type="button" data-act="li-tick" data-i="' + i + '" aria-label="' + (x.done ? 'Untick: ' : 'Tick: ') + esc(x.t) + '">' + (x.done ? '×' : '☐') + '</button><button class="rtitle" type="button" data-act="li-tick" data-i="' + i + '"><span class="t">' + esc(x.t) + '</span></button><span></span></li>').join('') + '</ul>'
+    : emptyText('Nothing on this list yet.');
+  h += '<div class="addline"><input type="text" id="li-new" maxlength="200" placeholder="Add an item" aria-label="Add an item" autocomplete="off"><button type="button" class="btn ghost small" data-act="li-add">Add</button></div></div>';
+  h += '<div class="section linkrow"><button type="button" class="btn ghost small" data-act="li-reset">Untick all</button><button type="button" class="btn ghost small" data-act="li-clear">Clear ticked</button><button type="button" class="btn ghost small" data-act="li-edit">Edit list</button></div>';
+  return h;
+}
+function toggleOcc(e, d) {
+  const n = clone(e), s = new Set(e.doneDates || []);
+  const done = !s.has(d); if (done) s.add(d); else s.delete(d);
+  n.doneDates = [...s].sort();
+  commit(e, n, done ? 'Marked done' : 'Reopened');
+}
+function addListItem() {
+  const l = S.route.name === 'list' ? S.entries.get(S.route.id) : null, inp = $('#li-new');
+  if (!l || !inp) return;
+  const t = inp.value.trim(); if (!t) return;
+  const n = clone(l); n.items = (l.items || []).concat([{id: newId(), t, done: false}]);
+  writeEntry(n);
+  setTimeout(() => { const f = $('#li-new'); if (f) try { f.focus(); } catch (x) {} }, 30);
 }
 
 function eventsUpcoming(days) {
@@ -721,31 +1146,122 @@ function pageFuture() {
 }
 
 function pageCollections() {
-  const L = liveE();
-  const cols = sortedCols();
-  let h = topbar(backIndex) + '<h1 class="title-xl">Collections</h1><p class="kicker">Pages that gather entries by subject</p>';
-  if (!cols.length) h += '<div class="section">' + emptyText('No collections yet. Make one here, or while adding an entry.') + '</div>';
-  else h += '<div class="section"><ul class="toc">' + cols.map(c => {
-    const n = L.filter(e => (e.collections || []).includes(c.slug)).length;
-    return '<li><a href="#c-' + esc(c.slug) + '" data-go="c-' + esc(c.slug) + '"><span class="name">' + esc(c.name) + '</span><span class="lead"></span><span class="n">' + n + '</span></a></li>';
-  }).join('') + '</ul></div>';
+  const uc = useCounts(), t = S.sheet;
+  const item = (c, small, n) => '<li><a href="#c-' + esc(c.slug) + '" data-go="c-' + esc(c.slug) + '"><span class="name">' + esc(c.name) + (small ? '<small>' + small + '</small>' : '') + '</span><span class="lead"></span><span class="n">' + n + '</span></a></li>';
+  const sec = (label, list) => list.length ? '<div class="section"><p class="label">' + label + '</p><ul class="toc">' + list.join('') + '</ul></div>' : '';
+  const goals = colsOfType('goal'), projects = colsOfType('project'), areas = colsOfType('area'), plain = activeCols().filter(c => !ctype(c));
+  const archived = sortedCols().filter(c => cmeta(c).archived);
+  let h = topbar(backIndex, '<button type="button" data-act="add-col" style="font-size:12px;padding:0 4px">+ New</button>') + '<h1 class="title-xl">Collections</h1><p class="kicker">Goals, projects and areas are collections with a type</p>';
+  if (!S.cols.size) h += '<div class="section">' + emptyText('No collections yet. Make one here, or while adding an entry.') + '</div>';
+  h += sec('Goals', goals.map(g => { const m = cmeta(g), a = S.cols.get(m.area); return item(g, [a && esc(a.name), m.by && 'By ' + esc(shortDay(m.by))].filter(Boolean).join(' · '), goalPct(g.slug).pct + '%'); }));
+  h += sec('Projects', projects.map(p => { const m = cmeta(p), g = S.cols.get(m.goal), r = projPct(p.slug); return item(p, [g && esc(g.name), r.done + ' of ' + r.total + ' done', m.due && 'Due ' + esc(shortDay(m.due))].filter(Boolean).join(' · '), r.pct + '%'); }));
+  h += sec('Areas', areas.map(a => item(a, '', uc.get(a.slug) || 0)));
+  h += sec(goals.length || projects.length || areas.length ? 'Other collections' : 'Collections', plain.map(c => item(c, '', uc.get(c.slug) || 0)));
+  h += '<div class="section"><ul class="toc"><li><a href="#lists" data-go="lists"><span class="name">Lists<small>Tick-off lists, like shopping</small></span><span class="lead"></span><span class="n">' + lists().length + '</span></a></li></ul></div>';
+  if (archived.length) {
+    const open = S.showArchived;
+    h += '<div class="section"><p class="label"><button type="button" class="fold" data-act="show-arch" aria-expanded="' + !!open + '">' + (open ? '▾' : '▸') + ' Archived · ' + archived.length + '</button></p>' +
+      (open ? '<ul class="toc">' + archived.map(c => item(c, ({area: 'Area', goal: 'Goal', project: 'Project'}[ctype(c)] || ''), uc.get(c.slug) || 0)).join('') + '</ul>' : '') + '</div>';
+  }
   h += '<div class="section"><button type="button" class="addrow" data-act="add-col">+ New collection</button></div>';
   return h;
 }
 function sortKey(e) { return e.date || e.startDate || (e.month ? e.month + '-00' : '') || (e.createdAt || '').slice(0, 10); }
-function pageCollection(slug) {
-  const c = S.cols.get(slug);
-  const list = liveE().filter(e => (e.collections || []).includes(slug)).sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
-  let h = topbar('<a href="#collections" data-go="collections">‹ Collections</a>');
-  h += '<h1 class="title-xl">' + esc(c ? c.name : 'Collection') + '</h1><p class="kicker">' + list.length + ' entr' + (list.length === 1 ? 'y' : 'ies') + '</p>';
+function pageCollection(slug, all) {
+  const c = S.cols.get(slug), t = ctype(c);
+  if (c && !all && t === 'goal') return pageGoal(c);
+  if (c && !all && t === 'project') return pageProject(c);
+  const filt = S.colFilter || 'all';
+  const every = inCol(slug).sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
+  const keep = {all: () => true, task: e => e.kind === 'task', event: e => e.kind === 'event', note: e => e.kind === 'note', list: e => e.kind === 'list' || e.kind === 'habit'}[filt] || (() => true);
+  const list = every.filter(keep);
+  const back = all && (t === 'goal' || t === 'project') ? '<a href="#c-' + esc(slug) + '" data-go="c-' + esc(slug) + '">‹ ' + esc(c.name) + '</a>' : '<a href="#collections" data-go="collections">‹ Collections</a>';
+  let h = topbar(back, c ? '<button type="button" data-act="col-edit" data-slug="' + esc(slug) + '" style="font-size:12px;padding:0 4px">Edit</button>' : '');
+  const typeWord = {area: 'Area', goal: 'Goal', project: 'Project'}[t] || 'Collection';
+  h += '<h1 class="title-xl">' + esc(c ? c.name : 'Collection') + '</h1><p class="kicker">' + typeWord + ' · ' + every.length + ' entr' + (every.length === 1 ? 'y' : 'ies') + (cmeta(c).archived ? ' · Archived' : '') + '</p>';
   if (!c && S.mode !== 'connecting') return h + '<div class="section">' + emptyText("This collection isn't here any more.") + '</div>';
-  h += '<div class="section">' + (list.length ? '<ul class="list">' + list.map(e => rowEntry(e, {meta: whereLabel(e)})).join('') + '</ul>' : emptyText('Nothing in this collection yet.'));
+  if (t === 'area') {
+    const gs = colsOfType('goal').filter(g => cmeta(g).area === slug);
+    if (gs.length) h += '<div class="section"><p class="label">Goals in this area</p><ul class="toc">' + gs.map(g => '<li><a href="#c-' + esc(g.slug) + '" data-go="c-' + esc(g.slug) + '"><span class="name">' + esc(g.name) + '</span><span class="lead"></span><span class="n">' + goalPct(g.slug).pct + '%</span></a></li>').join('') + '</ul></div>';
+  }
+  const segF = (k, l) => '<button type="button" data-act="cf" data-k="' + k + '" aria-pressed="' + (filt === k) + '">' + l + '</button>';
+  h += '<div class="seg" style="margin-top:20px" role="group" aria-label="Show">' + segF('all', 'All') + segF('task', 'To-dos') + segF('event', 'Events') + segF('note', 'Notes') + segF('list', 'Lists') + '</div>';
+  h += '<div class="section" style="margin-top:14px">' + (list.length ? '<ul class="list">' + list.map(e => rowEntry(e, {meta: whereLabel(e)})).join('') + '</ul>' : emptyText(every.length ? 'Nothing of this kind here.' : 'Nothing in this collection yet.'));
   h += '<button type="button" class="addrow" data-act="add-here">+ Add to ' + esc(c ? c.name : 'this collection') + '</button></div>';
-  if (c && !list.length) {
+  if (c && !every.length) {
     const sure = S.confirm === 'col:' + slug;
     h += '<div class="section"><button type="button" class="btn danger small" data-act="col-remove" data-slug="' + esc(slug) + '">' + (sure ? 'Tap again to remove' : 'Remove this empty collection') + '</button></div>';
   }
   return h;
+}
+function notesLine(c) {
+  const n = inCol(c.slug).filter(e => e.kind === 'note' || e.kind === 'list').length;
+  return '<div class="section"><ul class="toc"><li><a href="#ca-' + esc(c.slug) + '" data-go="ca-' + esc(c.slug) + '"><span class="name">Notes and everything else<small>' + n + ' note' + (n === 1 ? '' : 's') + ' and lists · the full collection</small></span><span class="lead"></span><span class="n">›</span></a></li></ul></div>';
+}
+function pageGoal(c) {
+  const m = cmeta(c), a = S.cols.get(m.area), r = goalPct(c.slug), t = todayStr();
+  const ps = projectsOf(c.slug), items = inCol(c.slug);
+  const keepGoing = items.filter(e => e.kind === 'habit' || isRep(e)).sort((x, y) => (x.title || '').localeCompare(y.title || ''));
+  const steps = items.filter(e => (e.kind === 'task' && !isRep(e)) || e.kind === 'event').sort((x, y) => sortKey(x).localeCompare(sortKey(y)));
+  let h = topbar('<a href="#collections" data-go="collections">‹ Collections</a>', '<button type="button" data-act="col-edit" data-slug="' + esc(c.slug) + '" style="font-size:12px;padding:0 4px">Edit</button>');
+  h += '<h1 class="title-xl">' + esc(c.name) + '</h1><p class="kicker">' + ['Goal', a && esc(a.name), m.by && 'By ' + esc(shortDay(m.by))].filter(Boolean).join(' · ') + '</p>';
+  if (m.why) h += '<p class="why"><strong>Why:</strong> ' + esc(m.why) + '</p>';
+  h += '<div class="bigpct"><span>Overall · ' + r.done + ' of ' + r.total + ' to-dos done</span><b>' + r.pct + '%</b></div>' + barHtml(r.pct);
+  h += '<p class="hint">Every to-do in this goal and its projects counts once.</p>';
+  h += '<div class="section"><p class="label">Projects</p>' + (ps.length ? '<ul class="toc">' + ps.map(p => { const pr = projPct(p.slug), d = cmeta(p).due; return '<li><a href="#c-' + esc(p.slug) + '" data-go="c-' + esc(p.slug) + '"><span class="name">' + esc(p.name) + '<small>' + pr.done + ' of ' + pr.total + ' done' + (d ? ' · due ' + esc(shortDay(d)) : '') + '</small></span><span class="lead"></span><span class="n">' + pr.pct + '%</span></a></li>'; }).join('') + '</ul>' : emptyText('No projects yet.')) +
+    '<button type="button" class="addrow" data-act="add-proj" data-slug="' + esc(c.slug) + '">+ Add a project</button></div>';
+  if (keepGoing.length) h += '<div class="section"><p class="label">Keep going</p><ul class="list">' + keepGoing.map(e => rowEntry(e, {meta: e.kind === 'habit' ? streak(e) + '-day streak' : repeatLabel(e, e.date)})).join('') + '</ul><p class="hint">Habits and repeats show a streak, not a %, because they never finish.</p></div>';
+  h += '<div class="section"><p class="label">One-off to-dos and events</p>' + (steps.length ? '<ul class="list">' + steps.map(e => rowEntry(e, {meta: e.kind === 'event' ? shortDay(e.startDate) : e.date ? shortDay(e.date) : e.month ? monthName(e.month) : ''})).join('') + '</ul>' : emptyText('No steps yet.')) +
+    '<button type="button" class="addrow" data-act="add-here">+ Add a to-do or event</button></div>';
+  return h + notesLine(c);
+}
+function pageProject(c) {
+  const m = cmeta(c), g = S.cols.get(m.goal), r = projPct(c.slug), phases = m.phases || [];
+  const items = inCol(c.slug).filter(e => (e.kind === 'task' && !isRep(e)) || e.kind === 'event' || isRep(e) || e.kind === 'habit').sort((x, y) => sortKey(x).localeCompare(sortKey(y)));
+  const phaseOf = e => { const p = (e.phases || {})[c.slug]; return phases.some(x => x.id === p) ? p : null; };
+  const meta = e => e.kind === 'event' ? shortDay(e.startDate) : e.kind === 'habit' ? 'Habit' : isRep(e) ? repeatLabel(e, e.date) : e.date ? shortDay(e.date) : e.month ? monthName(e.month) : '—';
+  let h = topbar('<a href="#collections" data-go="collections">‹ Collections</a>', '<button type="button" data-act="col-edit" data-slug="' + esc(c.slug) + '" style="font-size:12px;padding:0 4px">Edit</button>');
+  h += '<h1 class="title-xl">' + esc(c.name) + '</h1><p class="kicker">' + ['Project', m.due && 'Due ' + esc(shortDay(m.due))].filter(Boolean).join(' · ') + '</p>';
+  if (g) h += '<p class="why">Part of goal: <a href="#c-' + esc(g.slug) + '" data-go="c-' + esc(g.slug) + '">' + esc(g.name) + '</a></p>';
+  h += '<div class="bigpct"><span>' + r.done + ' of ' + r.total + ' done</span><b>' + r.pct + '%</b></div>' + barHtml(r.pct);
+  const group = (label, list, ph) => {
+    const pr = pctOf(list.filter(e => e.kind === 'task' && !isRep(e) && status(e) !== 'cancelled'));
+    return '<div class="section"><p class="label"' + (ph ? ' data-hold="phase" data-slug="' + esc(c.slug) + '" data-ph="' + esc(ph) + '"' : '') + '><span>' + esc(label) + '</span><span>' + pr.done + '/' + pr.total + '</span></p>' +
+      (list.length ? '<ul class="list">' + list.map(e => rowEntry(e, {meta: meta(e)})).join('') + '</ul>' : emptyText('Nothing in this phase yet.')) +
+      '<button type="button" class="addrow" data-act="add-phase-item" data-slug="' + esc(c.slug) + '"' + (ph ? ' data-ph="' + esc(ph) + '"' : '') + '>+ Add to-do or event' + (ph ? ' here' : '') + '</button></div>';
+  };
+  if (!phases.length) h += group('To-dos and events', items, null);
+  else {
+    phases.forEach((p, i) => { h += group('Phase ' + (i + 1) + ' · ' + p.name, items.filter(e => phaseOf(e) === p.id), p.id); });
+    const loose = items.filter(e => !phaseOf(e));
+    if (loose.length) h += group('No phase yet', loose, null);
+  }
+  h += '<div class="section"><button type="button" class="addrow" data-act="ph-new" data-slug="' + esc(c.slug) + '">+ Add a phase</button>' +
+    '<p class="hint">Hold a phase name to rename it. Add as many phases as the project needs, or none. To put a to-do in a phase, tap it and pick the phase.</p></div>';
+  return h + notesLine(c);
+}
+function openPhaseSheet(slug, id) {
+  const c = S.cols.get(slug); if (!c) return;
+  const ph = (cmeta(c).phases || []).find(p => p.id === id);
+  S.sheet = {type: 'phase', slug, ph: id || null};
+  openSheet('<h2>' + (ph ? 'Phase' : 'New phase') + '</h2>' +
+    '<div class="field"><label for="ph-name">Name</label><input type="text" id="ph-name" class="big-input" maxlength="60" value="' + esc(ph ? ph.name : '') + '" data-autofocus placeholder="For example: Direction"></div>' +
+    '<p class="err" id="s-err" hidden></p>' +
+    '<div class="actions"><button type="button" class="btn primary" data-act="ph-save">' + (ph ? 'Save' : 'Add phase') + '</button>' +
+    (ph ? '<button type="button" class="btn" data-act="ph-up">Move up</button><button type="button" class="btn danger" data-act="ph-del">Delete phase</button>' : '') +
+    '<button type="button" class="btn ghost" data-act="close">Close</button></div>' +
+    (ph ? '<p class="hint">Deleting a phase keeps its to-dos. They move to "No phase yet".</p>' : ''), 'Phase');
+}
+function phaseFields(e) {
+  const ps = (e.collections || []).map(s => S.cols.get(s)).filter(c => c && ctype(c) === 'project' && (cmeta(c).phases || []).length);
+  return ps.map(c => '<div class="field"><label for="ph-of-' + esc(c.slug) + '">Phase in ' + esc(c.name) + '</label><select id="ph-of-' + esc(c.slug) + '" data-phase-of="' + esc(c.slug) + '"><option value="">No phase</option>' +
+    cmeta(c).phases.map(p => '<option value="' + esc(p.id) + '"' + (((e.phases || {})[c.slug]) === p.id ? ' selected' : '') + '>' + esc(p.name) + '</option>').join('') + '</select></div>').join('');
+}
+function readPhases(n) {
+  const sels = document.querySelectorAll('select[data-phase-of]'); if (!sels.length) return;
+  const ph = Object.assign({}, n.phases || {});
+  sels.forEach(s => { if (s.value) ph[s.dataset.phaseOf] = s.value; else delete ph[s.dataset.phaseOf]; });
+  n.phases = ph;
 }
 
 function inline(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); }
@@ -815,9 +1331,11 @@ function pageDeleted() {
   return h;
 }
 
+if (TEST) document.title = document.title + ' (test)';
 function banner() {
-  if (S.mode === 'error') return '<div class="banner">Couldn\'t reach your journal. Check your connection, then close and reopen it.</div>';
-  return '';
+  const tb = TEST ? '<div class="banner">Test copy. Changes here don\'t touch your real journal.</div>' : '';
+  if (S.mode === 'error') return tb + '<div class="banner">Couldn\'t reach your journal. Check your connection, then close and reopen it.</div>';
+  return tb;
 }
 function pageSignin() {
   const up = S.signup;
@@ -842,13 +1360,18 @@ function parseRoute(h) {
   if ((m = h.match(/^day-(\d{4}-\d{2}-\d{2})$/))) return {name: 'day', date: m[1]};
   if ((m = h.match(/^month-(\d{4}-\d{2})$/))) return {name: 'month', ym: m[1]};
   if ((m = h.match(/^c-([a-z0-9-]+)$/))) return {name: 'collection', slug: m[1]};
+  if ((m = h.match(/^ca-([a-z0-9-]+)$/))) return {name: 'collection', slug: m[1], all: true};
+  if ((m = h.match(/^week-(\d{4}-\d{2}-\d{2})$/))) return {name: 'week', date: monOf(m[1])};
   if ((m = h.match(/^n-([A-Za-z0-9_.~-]+)$/))) return {name: 'note', id: m[1]};
-  if (['calendar', 'future', 'collections', 'search', 'deleted'].includes(h)) return {name: h};
+  if ((m = h.match(/^l-([A-Za-z0-9_.~-]+)$/))) return {name: 'list', id: m[1]};
+  if (['calendar', 'future', 'collections', 'search', 'deleted', 'habits', 'lists'].includes(h)) return {name: h};
   return {name: 'index'};
 }
 function go(tok) {
   if (S.sheet || !$('#sheet-root').hidden) closeSheet();
+  const prevSlug = S.route && S.route.slug;
   S.route = parseRoute(tok); S.noteEdit = false; S.confirm = null; S.shown = null;
+  if (S.route.slug !== prevSlug) S.colFilter = 'all';
   try { history.pushState(null, '', '#' + tok); } catch (e) {}
   render();
   try { window.scrollTo(0, 0); } catch (e) {}
@@ -870,10 +1393,14 @@ function render() {
     case 'calendar': html = pageCalendar(); break;
     case 'future': html = pageFuture(); break;
     case 'collections': html = pageCollections(); break;
-    case 'collection': html = pageCollection(r.slug); break;
+    case 'collection': html = pageCollection(r.slug, r.all); break;
+    case 'week': html = pageWeek(r.date); break;
     case 'note': html = pageNote(r.id); break;
     case 'search': html = pageSearch(); break;
     case 'deleted': html = pageDeleted(); break;
+    case 'habits': html = pageHabits(); break;
+    case 'lists': html = pageLists(); break;
+    case 'list': html = pageList(r.id); break;
     default: html = pageIndex();
   }
   app.innerHTML = banner() + html;
@@ -888,6 +1415,8 @@ function captureDefaults() {
     case 'calendar': return {kind: 'event', startDate: S.calSel};
     case 'future': return {when: 'month', month: addMonths(t.slice(0, 7), 1)};
     case 'collection': return {col: r.slug};
+    case 'week': { const t2 = todayStr(); return {date: t2 >= r.date && t2 <= addDays(r.date, 6) ? t2 : r.date}; }
+    case 'lists': return {kind: 'list'};
     default: return {date: t};
   }
 }
@@ -904,6 +1433,7 @@ function exportCopy() {
 
 /* ---------- events ---------- */
 document.addEventListener('click', ev => {
+  if (S.eatClick && Date.now() < S.eatClick) { S.eatClick = 0; ev.preventDefault(); ev.stopPropagation(); return; }
   const g = ev.target.closest('[data-go]');
   if (g) { ev.preventDefault(); go(g.dataset.go); return; }
   const a = ev.target.closest('[data-act]');
@@ -912,19 +1442,21 @@ document.addEventListener('click', ev => {
   const e = id ? S.entries.get(id) : (S.sheet && S.sheet.id ? S.entries.get(S.sheet.id) : null);
   switch (act) {
     case 'close': closeSheet(); break;
-    case 'toggle': if (e) toggleTask(e); break;
-    case 'open': if (!e) break; if (e.kind === 'task') openTaskSheet(e); else if (e.kind === 'event') openEventSheet(e); else go('n-' + e.id); break;
+    case 'toggle': if (e) { if (isRep(e)) { if (a.dataset.occ) toggleOcc(e, a.dataset.occ); else openRepTaskSheet(e, null); } else toggleTask(e); } break;
+    case 'open': if (!e) break; if (e.kind === 'task') openTaskSheet(e, a.dataset.occ || null); else if (e.kind === 'event') openEventSheet(e); else if (e.kind === 'habit') openHabitSheet(e); else if (e.kind === 'list') go('l-' + e.id); else go('n-' + e.id); break;
     case 'k': {
       S.sheet.kind = a.dataset.k;
       a.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === a));
-      $('#c-tn').hidden = S.sheet.kind === 'event'; $('#c-ev').hidden = S.sheet.kind !== 'event';
-      $('#c-body-f').hidden = S.sheet.kind !== 'note';
+      $('#c-tn').hidden = S.sheet.kind === 'event' || S.sheet.kind === 'list'; $('#c-ev').hidden = S.sheet.kind !== 'event';
+      $('#c-body-f').hidden = S.sheet.kind !== 'note'; $('#c-items-f').hidden = S.sheet.kind !== 'list';
+      $('#c-rep').hidden = !(S.sheet.kind === 'task' && S.sheet.when === 'day');
       break;
     }
     case 'w': {
       S.sheet.when = a.dataset.w;
       a.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === a));
       $('#c-w-day').hidden = S.sheet.when !== 'day'; $('#c-w-month').hidden = S.sheet.when !== 'month';
+      $('#c-rep').hidden = !(S.sheet.kind === 'task' && S.sheet.when === 'day');
       break;
     }
     case 'c-add': submitCapture(); break;
@@ -937,13 +1469,63 @@ document.addEventListener('click', ev => {
     case 'm-later': if (e) { closeSheet(); moveEntry(e, {}); } break;
     case 's-save': if (e) {
       const title = $('#s-title').value.trim(); if (!title) { showErr('A task needs a name.'); break; }
-      const n = clone(e); n.title = title; n.collections = [...S.sheet.cols]; closeSheet(); commit(e, n, 'Saved');
+      const n = clone(e); n.title = title; n.collections = [...S.sheet.cols]; readPhases(n); closeSheet(); commit(e, n, 'Saved');
     } break;
     case 'ev-save': if (e) {
       const title = $('#s-title').value.trim(); if (!title) { showErr('An event needs a name.'); break; }
       const r = readEvent(); if (r.error) { showErr(r.error); break; }
-      const n = Object.assign(clone(e), r.data, {title, collections: [...S.sheet.cols]}); closeSheet(); commit(e, n, 'Event saved');
+      const n = Object.assign(clone(e), r.data, {title, collections: [...S.sheet.cols]}); readPhases(n); closeSheet(); commit(e, n, 'Event saved');
     } break;
+    case 'rp-day': a.setAttribute('aria-pressed', a.getAttribute('aria-pressed') !== 'true'); syncRepeat(); break;
+    case 'r-done': if (e && S.sheet.occ) { const occ = S.sheet.occ; closeSheet(); toggleOcc(e, occ); } break;
+    case 'r-skip': if (e && S.sheet.occ) {
+      const occ = S.sheet.occ, n = clone(e); n.skipDates = [...new Set((e.skipDates || []).concat([occ]))].sort();
+      closeSheet(); commit(e, n, 'Skipped ' + shortDay(occ));
+    } break;
+    case 'r-save': if (e) {
+      const title = $('#s-title').value.trim(); if (!title) { showErr('A to-do needs a name.'); break; }
+      const start = $('#r-start').value; if (!isDate(start)) { showErr('Choose a start day.'); break; }
+      const r = readRepeat(); if (r.error) { showErr(r.error); break; }
+      const n = Object.assign(clone(e), r.data, {title, date: start, month: null, collections: [...S.sheet.cols]}); readPhases(n);
+      if (r.data.repeat === 'none') { delete n.doneDates; delete n.skipDates; n.status = 'open'; }
+      else { n.doneDates = n.doneDates || []; n.skipDates = n.skipDates || []; n.status = 'open'; n.doneAt = null; }
+      closeSheet(); commit(e, n, r.data.repeat === 'none' ? 'Now a one-off to-do on ' + shortDay(start) : 'Saved · ' + repeatLabel(n, n.date));
+    } break;
+    case 's-repeat': if (e) {
+      const n = clone(e); if (!isDate(n.date)) { n.date = todayStr(); n.month = null; }
+      n.repeat = 'weekly'; closeSheet(); openRepTaskSheet(n, null);
+    } break;
+    case 'h-new': openHabitSheet(); break;
+    case 'h-save': {
+      const title = $('#h-title').value.trim(); if (!title) { showErr('A habit needs a name.'); break; }
+      const start = $('#h-start').value; if (!isDate(start)) { showErr('Choose a start day.'); break; }
+      const r = readRepeat(true); if (r.error) { showErr(r.error); break; }
+      const prev = S.sheet.id ? S.entries.get(S.sheet.id) : null;
+      const n = prev ? clone(prev) : {id: newId(), kind: 'habit', createdAt: nowISO(), history: [], ticks: []};
+      Object.assign(n, r.data, {title, date: start, month: null, collections: [...S.sheet.cols]});
+      closeSheet(); commit(prev, n, prev ? 'Habit saved' : 'Habit added');
+      break;
+    }
+    case 'h-tick': if (e && e.kind === 'habit') {
+      const d = a.dataset.d; if (!isDate(d) || d > todayStr()) break;
+      const n = clone(e), s = new Set(e.ticks || []); if (s.has(d)) s.delete(d); else s.add(d);
+      n.ticks = [...s].sort(); writeEntry(n);
+    } break;
+    case 'li-tick': case 'li-reset': case 'li-clear': case 'li-edit': {
+      const l = S.route.name === 'list' ? S.entries.get(S.route.id) : null; if (!l) break;
+      if (act === 'li-edit') { openListSheet(l); break; }
+      const n = clone(l); n.items = (l.items || []).map(x => Object.assign({}, x));
+      if (act === 'li-tick') { const x = n.items[Number(a.dataset.i)]; if (!x) break; x.done = !x.done; writeEntry(n); }
+      else if (act === 'li-reset') { n.items.forEach(x => { x.done = false; }); commit(l, n, 'All unticked'); }
+      else { n.items = n.items.filter(x => !x.done); commit(l, n, 'Ticked items cleared'); }
+      break;
+    }
+    case 'li-add': addListItem(); break;
+    case 'l-save': if (e) {
+      const title = $('#l-title').value.trim(); if (!title) { showErr('A list needs a name.'); break; }
+      const n = clone(e); n.title = title; n.collections = [...S.sheet.cols]; closeSheet(); commit(e, n, 'List saved');
+    } break;
+    case 'l-delete': if (e) { closeSheet(); softDelete(e); go('lists'); } break;
     case 's-delete': if (e) { closeSheet(); softDelete(e); } break;
     case 'move-here': if (e) moveEntry(e, {date: todayStr()}); break;
     case 'add-here': openCapture(captureDefaults()); break;
@@ -976,6 +1558,43 @@ document.addEventListener('click', ev => {
     case 'auth-toggle': S.signup = !S.signup; S.notice = null; S.shown = null; render(); break;
     case 'signout': if (sb) sb.auth.signOut(); break;
     case 'add-col': openNewCollection(); break;
+    case 'col-edit': openColSheet(a.dataset.slug); break;
+    case 'add-proj': openColSheet(null, {type: 'project', goal: a.dataset.slug}); break;
+    case 'ct': S.sheet.ctype = a.dataset.t; a.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === a)); colTypeHelp(); break;
+    case 'cs-save': {
+      const name = $('#cs-name').value.trim().replace(/\s+/g, ' '); if (!name) { showErr('Give the collection a name.'); break; }
+      const slug0 = S.sheet.slug, old = slug0 ? S.cols.get(slug0) : null;
+      const clash = sortedCols().find(c => c.name.toLowerCase() === name.toLowerCase() && c.slug !== slug0);
+      if (clash) { showErr('You already have a collection called ' + clash.name + '.'); break; }
+      const m = Object.assign({}, cmeta(old)), t2 = S.sheet.ctype || '';
+      m.type = t2 || null;
+      if (t2 === 'goal') { m.area = $('#cs-area').value || null; m.by = $('#cs-by').value || null; m.why = $('#cs-why').value.trim() || null; }
+      if (t2 === 'project') { m.goal = $('#cs-goalof').value || null; m.due = $('#cs-due').value || null; }
+      let slug = slug0; if (!slug) { slug = slugify(name); if (S.cols.has(slug)) slug += '-' + Date.now().toString(36).slice(-3); }
+      Object.keys(m).forEach(k => { if (m[k] == null) delete m[k]; });
+      writeCol({slug, name, createdAt: old ? old.createdAt : nowISO(), meta: m}); closeSheet();
+      if (!slug0) go('c-' + slug); else toast('Saved');
+      break;
+    }
+    case 'cs-archive': { const c = S.cols.get(S.sheet.slug); if (!c) break; const m = Object.assign({}, cmeta(c)); m.archived = !m.archived; if (!m.archived) delete m.archived; writeCol(Object.assign({}, c, {meta: m})); closeSheet(); toast(m.archived ? c.name + ' archived' : c.name + ' is back'); break; }
+    case 'cs-remove': { const s = S.sheet.slug; closeSheet(); if (s && !inCol(s).length) { purgeCol(s); go('collections'); toast('Collection removed'); } break; }
+    case 'cf': S.colFilter = a.dataset.k; render(); break;
+    case 'show-arch': S.showArchived = !S.showArchived; render(); break;
+    case 'fold': { const k = a.dataset.k, open = a.getAttribute('aria-expanded') === 'true'; S.fold[k] = !open; try { localStorage.setItem('lhq-fold', JSON.stringify(S.fold)); } catch (x) {} render(); break; }
+    case 'add-phase-item': openCapture({col: a.dataset.slug, phase: a.dataset.ph ? {slug: a.dataset.slug, id: a.dataset.ph} : null}); break;
+    case 'ph-new': openPhaseSheet(a.dataset.slug, null); break;
+    case 'ph-save': case 'ph-up': case 'ph-del': {
+      const c = S.cols.get(S.sheet.slug); if (!c) break;
+      const m = Object.assign({}, cmeta(c)), ps = (m.phases || []).map(p => Object.assign({}, p)), id = S.sheet.ph, i = ps.findIndex(p => p.id === id);
+      if (act === 'ph-save') {
+        const name = $('#ph-name').value.trim(); if (!name) { showErr('Give the phase a name.'); break; }
+        if (i >= 0) ps[i].name = name; else ps.push({id: newId().slice(0, 8), name});
+      } else if (act === 'ph-up') { if (i > 0) { const x = ps[i]; ps[i] = ps[i - 1]; ps[i - 1] = x; } }
+      else if (i >= 0) ps.splice(i, 1);
+      m.phases = ps; writeCol(Object.assign({}, c, {meta: m})); closeSheet();
+      toast(act === 'ph-del' ? 'Phase deleted' : act === 'ph-up' ? 'Phase moved up' : 'Phase saved');
+      break;
+    }
     case 'nc-create': {
       const name = $('#nc-name').value.trim().replace(/\s+/g, ' '); if (!name) { showErr('Give the collection a name.'); break; }
       const ex = sortedCols().find(c => c.name.toLowerCase() === name.toLowerCase());
@@ -989,17 +1608,89 @@ document.addEventListener('click', ev => {
 document.addEventListener('change', ev => {
   if (ev.target.id === 'ev-allday') document.querySelectorAll('.ev-time').forEach(el => { el.hidden = ev.target.checked; });
   if (ev.target.id === 'ev-sd') { const ed = $('#ev-ed'); if (ed && (!ed.value || ed.value < ev.target.value)) ed.value = ev.target.value; }
+  if (['rp-rep', 'rp-end', 'rp-unit', 'rp-until', 'rp-every', 'rp-weeks', 'c-date', 'ev-sd', 'r-start', 'h-start'].includes(ev.target.id)) syncRepeat();
 });
-document.addEventListener('input', ev => { if (ev.target.id === 'q') $('#results').innerHTML = searchResults(ev.target.value); });
+document.addEventListener('input', ev => { if (ev.target.id === 'pick-q') { S.pickQ = ev.target.value; refreshPicker(); return; } if (ev.target.id === 'q') $('#results').innerHTML = searchResults(ev.target.value); if (ev.target.id === 'rp-every' || ev.target.id === 'rp-weeks') repeatSummary(); });
 document.addEventListener('keydown', ev => {
   if (ev.key === 'Escape' && S.sheet) { closeSheet(); return; }
   if (ev.key === 'Enter' && !ev.shiftKey) {
     if (ev.target.id === 'c-title') { ev.preventDefault(); submitCapture(); }
-    else if (ev.target.id === 'newcol') { ev.preventDefault(); addNewCol(); }
+    else if (ev.target.id === 'pick-q') { ev.preventDefault(); addNewCol(); }
+    else if (ev.target.id === 'cs-name' || ev.target.id === 'ph-name') { ev.preventDefault(); const b = document.querySelector('[data-act="cs-save"],[data-act="ph-save"]'); if (b) b.click(); }
+    else if (ev.target.id === 'li-new') { ev.preventDefault(); addListItem(); }
     else if (ev.target.id === 'nc-name') { ev.preventDefault(); const b = document.querySelector('[data-act="nc-create"]'); if (b) b.click(); }
   }
 });
-$('#fab').addEventListener('click', () => { if (S.mode !== 'connecting') openCapture(captureDefaults()); });
+/* Hold (phase names) and drag to move (to-dos and notes onto days). Touch and mouse. */
+let G = null;
+function gCancel() { if (!G) return; clearTimeout(G.timer); if (G.ghost) G.ghost.remove(); if (G.src) G.src.classList.remove('dragsrc'); if (G.over) G.over.classList.remove('drop-on'); document.body.classList.remove('dragging'); G = null; }
+function gStart(el, x, y) {
+  gCancel();
+  G = {el, x, y, active: false, timer: setTimeout(gFire, el.dataset.hold ? 500 : 380)};
+}
+function gFire() {
+  if (!G) return;
+  const el = G.el;
+  S.eatClick = Date.now() + 800; S.holdAt = Date.now();
+  try { navigator.vibrate && navigator.vibrate(12); } catch (x) {}
+  if (el.dataset.hold === 'phase') { const s = el.dataset.slug, p = el.dataset.ph; gCancel(); openPhaseSheet(s, p); return; }
+  const e = S.entries.get(el.dataset.drag); if (!e) { gCancel(); return; }
+  G.active = true; G.src = el; el.classList.add('dragsrc'); document.body.classList.add('dragging');
+  const gh = document.createElement('div'); gh.className = 'drag-ghost'; gh.textContent = e.title || 'Untitled';
+  document.body.appendChild(gh); G.ghost = gh; gMove(G.x, G.y);
+}
+function gMove(x, y) {
+  if (!G || !G.active) return;
+  G.x = x; G.y = y; G.ghost.style.left = x + 'px'; G.ghost.style.top = y + 'px';
+  const t = document.elementFromPoint(x, y), over = t && t.closest('[data-drop]');
+  if (over !== G.over) { if (G.over) G.over.classList.remove('drop-on'); if (over) over.classList.add('drop-on'); G.over = over; }
+  const edge = 70, h = window.innerHeight;
+  if (y < edge) window.scrollBy(0, -12); else if (y > h - edge) window.scrollBy(0, 12);
+}
+function gEnd() {
+  if (!G) return;
+  if (G.active) {
+    S.eatClick = Date.now() + 500;
+    const id = G.el.dataset.drag, d = G.over && G.over.dataset.drop;
+    gCancel();
+    const e = S.entries.get(id);
+    if (e && isDate(d)) moveEntry(e, {date: d});
+    return;
+  }
+  gCancel();
+}
+document.addEventListener('touchstart', ev => {
+  if (ev.touches.length !== 1) { gCancel(); return; }
+  const el = ev.target.closest('[data-drag],[data-hold]'); if (!el) return;
+  gStart(el, ev.touches[0].clientX, ev.touches[0].clientY);
+}, {passive: true});
+document.addEventListener('touchmove', ev => {
+  if (!G) return;
+  const p = ev.touches[0];
+  if (!G.active) { if (Math.abs(p.clientX - G.x) > 10 || Math.abs(p.clientY - G.y) > 10) gCancel(); return; }
+  ev.preventDefault(); gMove(p.clientX, p.clientY);
+}, {passive: false});
+document.addEventListener('touchend', ev => { if ((G && G.active) || Date.now() - (S.holdAt || 0) < 1500) { ev.preventDefault(); S.holdAt = 0; } gEnd(); }, {passive: false});
+document.addEventListener('touchcancel', gCancel);
+document.addEventListener('mousedown', ev => {
+  if (ev.button !== 0) return;
+  const el = ev.target.closest('[data-drag],[data-hold]'); if (!el) return;
+  gStart(el, ev.clientX, ev.clientY);
+});
+document.addEventListener('mousemove', ev => {
+  if (!G) return;
+  if (!G.active) { if (Math.abs(ev.clientX - G.x) > 6 || Math.abs(ev.clientY - G.y) > 6) gCancel(); return; }
+  ev.preventDefault(); gMove(ev.clientX, ev.clientY);
+});
+document.addEventListener('mouseup', gEnd);
+document.addEventListener('contextmenu', ev => { if (ev.target.closest('[data-drag],[data-hold]')) ev.preventDefault(); });
+
+$('#fab').addEventListener('click', () => {
+  if (S.mode === 'connecting') return;
+  if (S.route.name === 'habits') { openHabitSheet(); return; }
+  if (S.route.name === 'list') { const f = $('#li-new'); if (f) { try { f.scrollIntoView({block: 'center'}); f.focus(); } catch (x) {} return; } }
+  openCapture(captureDefaults());
+});
 S.tz = devTZ();
 function clockCheck() { const t = todayStr(), z = devTZ(); if (t !== S.today || z !== S.tz) { S.today = t; S.tz = z; if (!S.sheet) render(); } }
 setInterval(clockCheck, 60000);
